@@ -1,26 +1,225 @@
 @import "tailwindcss";
 
+@theme {
+  --color-ruby-red: #9b111e;
+  --color-ruby-red-hover: #b81423;
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, Menlo,
+    Monaco, Consolas, monospace;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #05070B;
+  --foreground: #ffffff;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* ==========================================
+Layout Utilities
+========================================== */
+
+.container-elixir {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 2rem;
+}
+
+/* ==========================================
+Background Patterns
+========================================== */
+
+.bg-grid-pattern {
+  background-image:
+    linear-gradient(to right,
+      rgba(255, 255, 255, 0.03) 1px,
+      transparent 1px),
+    linear-gradient(to bottom,
+      rgba(255, 255, 255, 0.03) 1px,
+      transparent 1px);
+
+  background-size: 40px 40px;
+}
+
+.bg-dot-pattern {
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.06) 1px,
+      transparent 1px);
+
+  background-size: 24px 24px;
+}
+
+/* ==========================================
+Ruby Glow Effects
+========================================== */
+
+.glow-ruby-red {
+  box-shadow:
+    0 0 40px -10px rgba(155, 17, 30, 0.35);
+}
+
+.text-glow-ruby {
+  text-shadow:
+    0 0 12px rgba(155, 17, 30, 0.5);
+}
+
+/* ==========================================
+Hero Utilities
+========================================== */
+
+.hero-grid-fade {
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(circle at center,
+      transparent 0%,
+      rgba(0, 0, 0, 0.25) 70%,
+      rgba(0, 0, 0, 0.85) 100%);
+
+  pointer-events: none;
+}
+
+.terminal-border {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(9, 9, 11, 0.85);
+  backdrop-filter: blur(24px);
+}
+
+.terminal-text {
+  font-family: var(--font-mono);
+  letter-spacing: 0.02em;
+}
+
+/* ==========================================
+Scrollbar
+========================================== */
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9b111e;
+}
+
+/* ==========================================
+Cursor Blink
+========================================== */
+
+@keyframes cursor-blink {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}
+
+.animate-cursor-blink {
+  animation: cursor-blink 1s step-end infinite;
+}
+
+@keyframes starTwinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.6);
+  }
+}
+
+.animate-star {
+  animation-name: starTwinkle;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+/* ==========================================
+Global Design System Utilities
+========================================== */
+
+/* Glassmorphism card — canonical card style from Contact page */
+.glass-card {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-radius: 1rem;
+}
+
+.glass-card-hover {
+  transition: border-color 300ms ease, background 300ms ease, transform 300ms ease;
+}
+
+.glass-card-hover:hover {
+  border-color: rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.05);
+  transform: translateY(-4px);
+}
+
+/* Fade up animation for scroll-triggered sections */
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.6s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+/* Section padding utility */
+.section-py {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+/* Gradient dividers */
+.divider-gradient {
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.08), transparent);
+}
+
+/* Selection colour */
+::selection {
+  background: rgba(155, 17, 30, 0.3);
+  color: #ffffff;
 }
