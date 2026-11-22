@@ -5,63 +5,63 @@ import { motion } from "framer-motion";
 const LIFECYCLE_STEPS = [
   {
     step: "01",
-    title: "Discovery & Blueprint",
-    subtitle: "Understanding business variables",
+    title: "Discovery & Architecture Blueprint",
+    subtitle: "Aligning on business goals and requirements",
     description:
-      "We dive deep into your existing architecture, customer drop-off data, and operational flows to isolate bottlenecks and model a custom engineering plan.",
+      "We analyze your business model, customer journeys, and technical bottlenecks to create a comprehensive blueprint and milestone schedule before building begins.",
   },
   {
     step: "02",
-    title: "Custom Prototyping",
-    subtitle: "High-fidelity interactive designs",
+    title: "Interface & Experience Design",
+    subtitle: "Custom visual craft and conversion pathways",
     description:
-      "We prototype high-fidelity, interactive designs using Inter typography, strict grids, and micro-interactions to finalize the visual experience before code begins.",
+      "We design pixel-perfect layouts using Inter typography, generous whitespace, and minimal UI elements — reviewed and refined with your team.",
   },
   {
     step: "03",
-    title: "Edge-Compiled Build",
-    subtitle: "Clean code & peak performance",
+    title: "Modern Full-Stack Engineering",
+    subtitle: "Clean code with Next.js and TypeScript",
     description:
-      "We build your platform using Next.js App Router and serverless architectures. Every page is optimized for edge-delivery, ensuring sub-100ms render speeds.",
+      "We build your platform with modern server components, zero template bloat, sub-2s speed optimization, and robust API integrations.",
   },
   {
     step: "04",
-    title: "Vigilant Testing",
-    subtitle: "Rigorous quality controls",
+    title: "Quality Assurance & Performance Audit",
+    subtitle: "Cross-device, accessibility, and SEO validation",
     description:
-      "We stress-test the product under heavy simulated load, run cross-browser accessibility reviews, and audit search engine rankings to ensure a flawless release.",
+      "Every page is stress-tested across mobile, tablet, and desktop viewports, verifying 95+ Core Web Vitals scores and rock-solid reliability.",
   },
   {
     step: "05",
-    title: "Precision Deployment",
-    subtitle: "CI/CD automated launch",
+    title: "Deployment & Ongoing Support",
+    subtitle: "Smooth launch and continuous technology partnership",
     description:
-      "We deploy to global CDNs (Vercel/AWS Edge) with fully automated CI/CD pathways, clean redirects, and precise SEO markup for instant organic search indexing.",
+      "We handle edge CDN deployment, analytics tracking, and DNS routing with zero downtime, followed by active post-launch support and warranty.",
   },
 ];
 
 export default function Lifecycle() {
   return (
-    <section id="process" className="relative py-32 border-t border-white/5 bg-black overflow-hidden">
+    <section id="process" className="relative py-28 lg:py-32 border-t border-white/5 bg-black overflow-hidden">
       {/* Background Dot Grid */}
       <div className="absolute inset-0 bg-dot-pattern opacity-10 pointer-events-none" />
 
       {/* Ruby glow accent in the bottom right corner */}
-      <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-ruby-red/5 blur-[150px] pointer-events-none" />
+      <div className="absolute bottom-0 right-0 w-[400px] h-[400px] bg-[#9B111E]/5 blur-[150px] pointer-events-none" />
 
       <div className="container-elixir relative z-10">
         
         {/* Header */}
-        <div className="max-w-3xl mb-24">
-          <div className="font-mono text-xs tracking-[0.25em] text-[#9B111E] uppercase mb-6">
-            {"// 06. THE_LIFECYCLE"}
+        <div className="max-w-3xl mb-20">
+          <div className="font-mono text-xs tracking-[0.25em] text-[#9B111E] uppercase mb-4 font-semibold">
+            {"// 06. OUR PROCESS"}
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight leading-tight uppercase">
-            Our Engineering Process.
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white">
+            A disciplined path from concept to production.
           </h2>
-          <p className="mt-6 text-zinc-400 max-w-2xl leading-relaxed">
-            From architecture plan to deployment automation, we follow a strict development sequence 
-            to guarantee zero errors and peak performance.
+          <p className="mt-4 text-zinc-400 text-base sm:text-lg leading-relaxed">
+            We follow a structured engineering lifecycle combining creative design with
+            procedural rigor to guarantee transparent progress and reliable execution.
           </p>
         </div>
 
@@ -75,7 +75,7 @@ export default function Lifecycle() {
           <div className="absolute left-[30px] md:left-1/2 top-4 -translate-x-[2.5px] w-[6px] h-24 rounded-full bg-gradient-to-b from-[#9B111E] to-transparent animate-pulse" />
 
           {/* Steps */}
-          <div className="space-y-16">
+          <div className="space-y-12 sm:space-y-16">
             {LIFECYCLE_STEPS.map((item, idx) => {
               const isEven = idx % 2 === 0;
               return (
@@ -88,7 +88,7 @@ export default function Lifecycle() {
                 >
                   {/* Circle Indicator on the line */}
                   <div className="absolute left-[30px] md:left-1/2 top-2 -translate-x-[5px] md:-translate-x-1.5 w-3.5 h-3.5 rounded-full bg-black border-2 border-zinc-700 flex items-center justify-center z-20">
-                    <div className="w-1 h-1 rounded-full bg-zinc-700 hover:bg-[#9B111E] transition-colors" />
+                    <div className="w-1.5 h-1.5 rounded-full bg-[#9B111E]" />
                   </div>
 
                   {/* Left Side: Empty block for Desktop alignment */}
@@ -99,13 +99,13 @@ export default function Lifecycle() {
                     initial={{ opacity: 0, x: isEven ? -25 : 25 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true, margin: "-100px" }}
-                    transition={{ duration: 0.6 }}
+                    transition={{ duration: 0.5 }}
                     className="
                       w-full
                       md:w-1/2
                       pl-14
                       md:pl-0
-                      md:px-12
+                      md:px-10
                       flex
                       flex-col
                     "
@@ -113,32 +113,32 @@ export default function Lifecycle() {
                     <div
                       className="
                         group
-                        p-8
+                        p-6 sm:p-8
                         rounded-2xl
                         border
-                        border-white/5
-                        bg-zinc-950/20
-                        hover:border-zinc-800
-                        hover:bg-zinc-950/60
+                        border-white/10
+                        bg-zinc-950/40
+                        hover:border-white/20
+                        hover:bg-zinc-950/70
                         transition-all
                         duration-300
                         relative
                       "
                     >
                       {/* Step Number Badge */}
-                      <div className="font-mono text-3xl font-black text-[#9B111E]/40 group-hover:text-[#9B111E] transition-colors mb-2">
+                      <div className="font-mono text-2xl sm:text-3xl font-black text-[#9B111E]/40 group-hover:text-[#9B111E] transition-colors mb-2">
                         {item.step}
                       </div>
 
-                      <h3 className="text-xl font-bold text-white tracking-tight">
+                      <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight">
                         {item.title}
                       </h3>
                       
-                      <div className="font-mono text-[10px] tracking-wider text-zinc-500 uppercase mt-1 mb-4">
+                      <div className="font-mono text-[10px] tracking-wider text-zinc-500 uppercase mt-1 mb-3">
                         {"// "}{item.subtitle}
                       </div>
 
-                      <p className="text-sm text-zinc-400 leading-relaxed font-normal">
+                      <p className="text-xs sm:text-sm text-zinc-400 leading-relaxed font-normal">
                         {item.description}
                       </p>
                     </div>

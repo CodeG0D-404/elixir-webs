@@ -1,126 +1,146 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
+import { AlertTriangle, Clock, Layers, Workflow, ArrowRight } from "lucide-react";
 
 export default function ProblemAwareness() {
   const problems = [
     {
-      code: "SYS_ERR_01",
-      metric: "53% Drop-off",
-      title: "The Performance Bottleneck",
-      subtitle: "Latency kills conversion rates",
+      icon: Clock,
+      category: "CONVERSION BARRIER",
+      metric: "53% Drop-off Rate",
+      title: "The Speed & Performance Deficit",
+      subtitle: "Slow load times silently cost you customers",
       description:
-        "Every second of page load delay drops conversions by up to 20%. Generic templates and bloated CMS systems load megabytes of redundant JavaScript, pushing page-load past critical thresholds and ruining search rankings.",
-      status: "DEGRADED",
-      color: "text-amber-500",
+        "When a website takes longer than 2.5 seconds to load, over half of potential clients abandon the page. Outdated CMS setups and bloated page builders load megabytes of unnecessary scripts, damaging both search engine rankings and first impressions.",
+      resolution: "Custom Next.js builds loading under 1.5s globally.",
     },
     {
-      code: "SYS_ERR_02",
-      metric: "WordPress / Webflow",
-      title: "The Template Ceilings",
-      subtitle: "Cookie-cutter builds limit growth",
+      icon: Layers,
+      category: "GROWTH RESTRICTION",
+      metric: "Template Ceilings",
+      title: "Cookie-Cutter Template Limits",
+      subtitle: "Off-the-shelf themes cannot support unique business logic",
       description:
-        "Relying on generic drag-and-drop page builders locks your business into restrictive layouts, fragile plugin dependencies, and massive technical debt. Custom business logic becomes impossible to integrate.",
-      status: "RESTRICTED",
-      color: "text-orange-500",
+        "Generic themes and restrictive site builders force your business to fit their pre-packaged structure. When you need custom client workflows, complex pricing logic, or specialized portal integrations, templates break down and accumulate technical debt.",
+      resolution: "Bespoke engineering designed around your exact business model.",
     },
     {
-      code: "SYS_ERR_03",
-      metric: "Disconnected Systems",
-      title: "The Workflow Deficit",
-      subtitle: "Manual processes drain resources",
+      icon: Workflow,
+      category: "OPERATIONAL WASTE",
+      metric: "Manual Friction",
+      title: "Disconnected Business Tools",
+      subtitle: "Disparate software wastes team hours and causes errors",
       description:
-        "If your website, customer database, payment gateways, and automated notifications aren't speaking the same language, your engineering team is wasting hours on manual syncing and temporary hotfixes.",
-      status: "INEFFICIENT",
-      color: "text-[#9B111E]",
+        "When your website, CRM, invoicing, lead intake, and internal tracking operate in silos, your team wastes critical hours manually copying data and troubleshooting sync issues instead of focusing on revenue-generating work.",
+      resolution: "Integrated automated pipelines connecting your entire tech stack.",
     },
   ];
 
   return (
-    <section className="relative py-32 border-t border-white/5 bg-[#05070B] overflow-hidden">
+    <section className="relative py-28 lg:py-32 border-t border-white/5 bg-[#05070B] overflow-hidden">
       {/* Subtle Grid Lines */}
       <div className="absolute inset-0 bg-grid-pattern opacity-10 pointer-events-none" />
 
       <div className="container-elixir relative z-10">
         {/* Section Header */}
         <div className="max-w-3xl">
-          <div className="font-mono text-xs tracking-[0.25em] text-[#9B111E] uppercase mb-6">
-            // 02. PROBLEM_AWARENESS
+          <div className="font-mono text-xs tracking-[0.25em] text-[#9B111E] uppercase mb-4 font-semibold">
+            // 02. THE CHALLENGE
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight leading-tight uppercase">
-            The Hidden Cost of <br />
-            Standard Web Engineering.
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white">
+            The hidden cost of standard agency templates.
           </h2>
-          <p className="mt-6 text-zinc-400 max-w-2xl leading-relaxed">
-            Most digital systems are built on outdated platforms, resulting in slow load speeds, 
-            rigid frameworks, and fragile integrations that quietly bleed business revenue.
+          <p className="mt-6 text-zinc-400 max-w-2xl text-base sm:text-lg leading-relaxed">
+            Most digital projects fail not because of a lack of effort, but because they are built on
+            fragile foundations. We address the root issues that prevent business websites and platforms
+            from delivering real commercial value.
           </p>
         </div>
 
-        {/* Tech Grid */}
+        {/* Problem Cards Grid */}
         <div className="mt-16 grid grid-cols-1 lg:grid-cols-3 gap-6">
-          {problems.map((item, index) => (
-            <motion.div
-              key={item.code}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.6, delay: index * 0.1 }}
-              className="
-                group
-                relative
-                rounded-2xl
-                border
-                border-white/5
-                bg-zinc-950/40
-                p-8
-                flex
-                flex-col
-                justify-between
-                transition-all
-                duration-300
-                hover:border-zinc-800
-                hover:bg-zinc-950/80
-              "
-            >
-              {/* Box Corner Accents */}
-              <div className="absolute top-0 right-0 w-8 h-[1px] bg-white/5 group-hover:bg-white/20 transition-colors" />
-              <div className="absolute top-0 right-0 w-[1px] h-8 bg-white/5 group-hover:bg-white/20 transition-colors" />
+          {problems.map((item, index) => {
+            const Icon = item.icon;
+            return (
+              <motion.div
+                key={item.title}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, margin: "-100px" }}
+                transition={{ duration: 0.6, delay: index * 0.1 }}
+                className="
+                  group
+                  relative
+                  rounded-2xl
+                  border
+                  border-white/10
+                  bg-zinc-950/50
+                  p-8
+                  flex
+                  flex-col
+                  justify-between
+                  transition-all
+                  duration-300
+                  hover:border-[#9B111E]/40
+                  hover:bg-zinc-950/80
+                "
+              >
+                <div>
+                  {/* Category & Metric Header */}
+                  <div className="flex items-center justify-between font-mono text-xs text-zinc-500 mb-6 pb-4 border-b border-white/5">
+                    <span className="text-[10px] uppercase tracking-wider text-zinc-400">
+                      {item.category}
+                    </span>
+                    <span className="font-mono text-xs text-[#9B111E] font-semibold">
+                      {item.metric}
+                    </span>
+                  </div>
 
-              <div>
-                {/* Tech Log Header */}
-                <div className="flex items-center justify-between font-mono text-xs text-zinc-500 mb-8">
-                  <span>{item.code}</span>
-                  <span className={`font-semibold tracking-wider ${item.color}`}>
-                    [ STATUS: {item.status} ]
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-lg border border-white/10 bg-white/[0.03] text-[#9B111E]">
+                      <Icon size={18} />
+                    </div>
+                    <h3 className="text-xl font-bold text-white">
+                      {item.title}
+                    </h3>
+                  </div>
+
+                  <div className="text-xs text-zinc-400 tracking-wide uppercase font-mono font-medium mb-4">
+                    {item.subtitle}
+                  </div>
+
+                  <p className="text-sm text-zinc-400 leading-relaxed font-normal">
+                    {item.description}
+                  </p>
+                </div>
+
+                {/* The Elixir Solution */}
+                <div className="mt-8 pt-6 border-t border-white/5 font-mono text-xs">
+                  <span className="text-[10px] text-zinc-500 uppercase tracking-wider block mb-1">
+                    OUR APPROACH
+                  </span>
+                  <span className="text-zinc-200 font-sans text-xs">
+                    {item.resolution}
                   </span>
                 </div>
+              </motion.div>
+            );
+          })}
+        </div>
 
-                {/* Main Metric Highlight */}
-                <div className="text-3xl font-extrabold tracking-tight text-white mb-2 font-mono">
-                  {item.metric}
-                </div>
-
-                {/* Problem Info */}
-                <h3 className="text-xl font-bold text-zinc-100 group-hover:text-white transition-colors">
-                  {item.title}
-                </h3>
-                <div className="text-xs text-[#9B111E] tracking-wider uppercase font-semibold mt-1 mb-6">
-                  {item.subtitle}
-                </div>
-
-                <p className="text-sm text-zinc-400 leading-relaxed font-normal">
-                  {item.description}
-                </p>
-              </div>
-
-              {/* Status Code Footer */}
-              <div className="mt-8 pt-6 border-t border-white/5 flex items-center justify-between font-mono text-[10px] text-zinc-600">
-                <span>SYSTEM DIAGNOSIS</span>
-                <span className="group-hover:text-zinc-400 transition-colors">INITIATE UPDATE &rarr;</span>
-              </div>
-            </motion.div>
-          ))}
+        {/* Section Footnote */}
+        <div className="mt-12 flex flex-wrap items-center justify-between gap-4 rounded-xl border border-white/5 bg-white/[0.01] p-6 text-sm text-zinc-400">
+          <span>
+            Ready to upgrade your business from fragile templates to high-performance custom architecture?
+          </span>
+          <Link
+            href="/services"
+            className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-[#9B111E] hover:text-white transition-colors"
+          >
+            <span>Explore our full services &rarr;</span>
+          </Link>
         </div>
       </div>
     </section>

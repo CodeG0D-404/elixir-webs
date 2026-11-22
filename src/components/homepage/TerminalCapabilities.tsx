@@ -1,103 +1,132 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 import Terminal from "../Terminal";
+import { ArrowRight, Globe, Layout, Layers, Cpu } from "lucide-react";
 
 export default function TerminalCapabilities() {
   const capabilities = [
     {
-      title: "WEBSITES",
+      title: "Website Design & Development",
       description:
-        "Marketing platforms and landing page designs crafted to establish instant authority and optimize user conversions.",
-      module: "websites",
+        "Custom, high-converting digital storefronts designed to establish instant authority, rank on Google, and convert visitors into active clients.",
+      href: "/services/website-development",
+      icon: Globe,
+      badge: "CORE STOREFRONT",
     },
     {
-      title: "DASHBOARDS",
+      title: "Web Applications & Portals",
       description:
-        "Internal portals, operational pipelines, and real-time visualization widgets that unify business metrics.",
-      module: "dashboards",
+        "Bespoke operational dashboards, customer portals, and internal workflows engineered to eliminate business bottlenecks.",
+      href: "/services/web-applications",
+      icon: Layout,
+      badge: "CUSTOM SOFTWARE",
     },
     {
-      title: "AI AUTOMATION",
+      title: "SaaS Product Development",
       description:
-        "Secure backend LLM agent endpoints and self-healing system pipelines built to drop manual operations to zero.",
-      module: "ai-automation",
+        "End-to-end software product engineering with subscription billing, user authentication, and multi-tenant architectures.",
+      href: "/services/saas-development",
+      icon: Layers,
+      badge: "RECURRING REVENUE",
     },
     {
-      title: "SAAS PLATFORMS",
+      title: "AI & Workflow Automation",
       description:
-        "Multi-tenant subscriber networks, secure client gates, and automated Stripe billing integrations designed for scaling.",
-      module: "saas-platforms",
+        "Practical business automation and intelligent workflows that reduce manual labor, eliminate errors, and accelerate team throughput.",
+      href: "/services/ai-automation",
+      icon: Cpu,
+      badge: "OPERATIONAL SPEED",
     },
   ];
 
   return (
-    <section id="services" className="relative py-32 border-t border-white/5 bg-[#05070B] overflow-hidden">
+    <section id="services" className="relative py-28 lg:py-32 border-t border-white/5 bg-[#05070B] overflow-hidden">
       {/* Background patterns */}
       <div className="absolute inset-0 bg-dot-pattern opacity-10 pointer-events-none" />
 
       <div className="container-elixir relative z-10">
         
         {/* Section Header */}
-        <div className="max-w-3xl mb-20">
-          <div className="font-mono text-xs tracking-[0.25em] text-[#9B111E] uppercase mb-6">
-            // 04. SYSTEM_CAPABILITIES
+        <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-16">
+          <div className="max-w-2xl">
+            <div className="font-mono text-xs tracking-[0.25em] text-[#9B111E] uppercase mb-4 font-semibold">
+              // 04. CORE CAPABILITIES
+            </div>
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight leading-tight text-white">
+              Digital solutions engineered for real outcomes.
+            </h2>
+            <p className="mt-4 text-zinc-400 text-base sm:text-lg leading-relaxed">
+              From customer-facing websites to custom web applications and business automation,
+              we build technology systems that help companies operate and grow efficiently.
+            </p>
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight leading-tight uppercase">
-            Systems We Engineer.
-          </h2>
-          <p className="mt-6 text-zinc-400 max-w-2xl leading-relaxed">
-            From high-converting web platforms to custom SaaS billing portals, we deliver digital 
-            infrastructure built to scale your business.
-          </p>
+
+          <Link
+            href="/services"
+            className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-zinc-300 hover:text-[#9B111E] transition-colors self-start"
+          >
+            <span>View all 9 service areas &rarr;</span>
+          </Link>
         </div>
 
-        {/* Layout Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        {/* Layout Grid: Capabilities Cards + Interactive Architecture Console */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           
           {/* Left Side: Modular Capabilities List */}
-          <div className="lg:col-span-6 space-y-6">
-            {capabilities.map((item, index) => (
-              <motion.div
-                key={item.title}
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true, margin: "-100px" }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                className="
-                  group
-                  rounded-2xl
-                  border
-                  border-white/5
-                  bg-zinc-950/20
-                  p-6
-                  transition-all
-                  duration-300
-                  hover:border-zinc-800
-                  hover:bg-zinc-950/60
-                "
-              >
-                <div className="flex items-center gap-3 mb-3">
-                  <span className="font-mono text-[10px] text-zinc-600">// CAP_MODULE_{index + 1}</span>
-                  <span className="h-[1px] flex-1 bg-white/5 group-hover:bg-white/10 transition-colors" />
-                </div>
+          <div className="lg:col-span-6 space-y-4">
+            {capabilities.map((item, index) => {
+              const Icon = item.icon;
+              return (
+                <motion.div
+                  key={item.title}
+                  initial={{ opacity: 0, x: -20 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true, margin: "-100px" }}
+                  transition={{ duration: 0.4, delay: index * 0.1 }}
+                >
+                  <Link
+                    href={item.href}
+                    className="
+                      group
+                      block
+                      rounded-2xl
+                      border
+                      border-white/10
+                      bg-zinc-950/40
+                      p-6
+                      transition-all
+                      duration-300
+                      hover:border-[#9B111E]/40
+                      hover:bg-zinc-950/80
+                    "
+                  >
+                    <div className="flex items-center justify-between mb-3">
+                      <div className="flex items-center gap-3">
+                        <div className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/10 bg-white/[0.03] text-[#9B111E] group-hover:scale-110 transition-transform">
+                          <Icon size={16} />
+                        </div>
+                        <span className="font-mono text-[10px] text-zinc-500 uppercase tracking-wider">
+                          {item.badge}
+                        </span>
+                      </div>
+                      <span className="font-mono text-xs text-zinc-500 group-hover:text-[#9B111E] transition-colors">
+                        EXPLORE &rarr;
+                      </span>
+                    </div>
 
-                <h3 className="font-mono text-lg font-bold text-white tracking-wide uppercase">
-                  {item.title}
-                </h3>
-                
-                <p className="mt-2 text-sm text-zinc-400 leading-relaxed font-normal">
-                  {item.description}
-                </p>
-
-                <div className="mt-4 flex items-center justify-between font-mono text-[10px] text-[#9B111E] font-semibold">
-                  <span>[ MODULE ACTIVE ]</span>
-                  <span className="text-zinc-600 group-hover:text-zinc-400 transition-colors uppercase">
-                    outcome: growth ready
-                  </span>
-                </div>
-              </motion.div>
-            ))}
+                    <h3 className="text-lg font-bold text-white group-hover:text-white transition-colors">
+                      {item.title}
+                    </h3>
+                    
+                    <p className="mt-2 text-sm text-zinc-400 leading-relaxed font-normal">
+                      {item.description}
+                    </p>
+                  </Link>
+                </motion.div>
+              );
+            })}
           </div>
 
           {/* Right Side: Interactive Live Code Terminal */}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef } from "react";
+import Link from "next/link";
 
 // ----------------------------------------------------
 // Step 01 Icon (Discovery Scanner)
@@ -13,7 +13,7 @@ function DiscoveryIcon({ isActive }: { isActive: boolean }) {
           cx="20"
           cy="20"
           r="8"
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="2.5"
         />
         <line
@@ -21,7 +21,7 @@ function DiscoveryIcon({ isActive }: { isActive: boolean }) {
           y1="26"
           x2="38"
           y2="38"
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="3"
           strokeLinecap="round"
         />
@@ -49,7 +49,7 @@ function PlanningIcon({ isActive }: { isActive: boolean }) {
         width="24"
         height="28"
         rx="2"
-        stroke={isActive ? "#00D2FF" : "#3f3f46"}
+        stroke={isActive ? "#9B111E" : "#3f3f46"}
         strokeWidth="2"
       />
       <line
@@ -57,7 +57,7 @@ function PlanningIcon({ isActive }: { isActive: boolean }) {
         y1="18"
         x2="30"
         y2="18"
-        stroke={isActive ? "#00D2FF" : "#3f3f46"}
+        stroke={isActive ? "#9B111E" : "#3f3f46"}
         strokeWidth="1.5"
         strokeDasharray="4 2"
         className={isActive ? "animate-blueprint" : ""}
@@ -67,7 +67,7 @@ function PlanningIcon({ isActive }: { isActive: boolean }) {
         y1="24"
         x2="30"
         y2="24"
-        stroke={isActive ? "#00D2FF" : "#3f3f46"}
+        stroke={isActive ? "#9B111E" : "#3f3f46"}
         strokeWidth="1.5"
         strokeDasharray="4 2"
         className={isActive ? "animate-blueprint" : ""}
@@ -78,7 +78,7 @@ function PlanningIcon({ isActive }: { isActive: boolean }) {
         y1="30"
         x2="26"
         y2="30"
-        stroke={isActive ? "#00D2FF" : "#3f3f46"}
+        stroke={isActive ? "#9B111E" : "#3f3f46"}
         strokeWidth="1.5"
         strokeDasharray="4 2"
         className={isActive ? "animate-blueprint" : ""}
@@ -89,7 +89,7 @@ function PlanningIcon({ isActive }: { isActive: boolean }) {
 }
 
 // ----------------------------------------------------
-// Step 03 Icon (Design bezier handles wiggle)
+// Step 03 Icon (Design bezier handles)
 // ----------------------------------------------------
 function DesignIcon({ isActive }: { isActive: boolean }) {
   return (
@@ -97,7 +97,7 @@ function DesignIcon({ isActive }: { isActive: boolean }) {
       <svg className="w-12 h-12" viewBox="0 0 48 48" fill="none">
         <path
           d="M10 32 C 18 16, 30 16, 38 32"
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="2"
           strokeLinecap="round"
         />
@@ -106,29 +106,29 @@ function DesignIcon({ isActive }: { isActive: boolean }) {
           y="30"
           width="4"
           height="4"
-          fill={isActive ? "#00D2FF" : "#3f3f46"}
+          fill={isActive ? "#9B111E" : "#3f3f46"}
         />
         <rect
           x="36"
           y="30"
           width="4"
           height="4"
-          fill={isActive ? "#00D2FF" : "#3f3f46"}
+          fill={isActive ? "#9B111E" : "#3f3f46"}
         />
         <line
           x1="18"
           y1="18"
           x2="30"
           y2="18"
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="1.5"
         />
         <circle cx="18" cy="18" r="2.5" fill={isActive ? "#FFFFFF" : "#3f3f46"} />
         <circle cx="30" cy="18" r="2.5" fill={isActive ? "#FFFFFF" : "#3f3f46"} />
         <path
           d="M 24 24 L 20 32 L 28 32 Z"
-          fill={isActive ? "#00D2FF" : "transparent"}
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          fill={isActive ? "#9B111E" : "transparent"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="1.5"
         />
       </svg>
@@ -145,14 +145,14 @@ function DevelopmentIcon({ isActive }: { isActive: boolean }) {
       <svg className="w-12 h-12" viewBox="0 0 48 48" fill="none">
         <path
           d="M16 16 L8 24 L16 32"
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
         <path
           d="M32 16 L40 24 L32 32"
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -162,7 +162,7 @@ function DevelopmentIcon({ isActive }: { isActive: boolean }) {
           y1="14"
           x2="22"
           y2="34"
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="2"
           strokeLinecap="round"
         />
@@ -180,14 +180,14 @@ function TestingIcon({ isActive }: { isActive: boolean }) {
       <svg className="w-12 h-12 relative z-10" viewBox="0 0 48 48" fill="none">
         <path
           d="M24 8 C 30 8, 36 12, 36 20 C 36 28, 30 36, 24 40 C 18 36, 12 28, 12 20 C 12 12, 18 8, 24 8 Z"
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="2"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
         <path
           d="M19 23 L23 27 L30 18"
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="2.5"
           strokeLinecap="round"
           strokeLinejoin="round"
@@ -195,7 +195,7 @@ function TestingIcon({ isActive }: { isActive: boolean }) {
       </svg>
       {isActive && (
         <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
-          <div className="w-10 h-10 rounded-full border-2 border-blue-400/40 animate-shield-wave absolute" />
+          <div className="w-10 h-10 rounded-full border-2 border-[#9B111E]/40 animate-shield-wave absolute" />
         </div>
       )}
     </div>
@@ -203,7 +203,7 @@ function TestingIcon({ isActive }: { isActive: boolean }) {
 }
 
 // ----------------------------------------------------
-// Step 06 Icon (Launch Rocket ignition)
+// Step 06 Icon (Launch Rocket)
 // ----------------------------------------------------
 function LaunchIcon({ isActive }: { isActive: boolean }) {
   return (
@@ -211,20 +211,20 @@ function LaunchIcon({ isActive }: { isActive: boolean }) {
       <svg className="w-12 h-12" viewBox="0 0 48 48" fill="none">
         <path
           d="M24 8 C 28 14, 28 26, 28 32 L 20 32 C 20 26, 20 14, 24 8 Z"
-          fill={isActive ? "rgba(0, 210, 255, 0.05)" : "transparent"}
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          fill={isActive ? "rgba(155, 17, 30, 0.15)" : "transparent"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="2"
         />
         <path
           d="M20 26 L14 30 L20 32 Z"
-          fill={isActive ? "rgba(0, 210, 255, 0.1)" : "transparent"}
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          fill={isActive ? "rgba(155, 17, 30, 0.2)" : "transparent"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="1.5"
         />
         <path
           d="M28 26 L34 30 L28 32 Z"
-          fill={isActive ? "rgba(0, 210, 255, 0.1)" : "transparent"}
-          stroke={isActive ? "#00D2FF" : "#3f3f46"}
+          fill={isActive ? "rgba(155, 17, 30, 0.2)" : "transparent"}
+          stroke={isActive ? "#9B111E" : "#3f3f46"}
           strokeWidth="1.5"
         />
         <path
@@ -235,8 +235,8 @@ function LaunchIcon({ isActive }: { isActive: boolean }) {
         {isActive && (
           <path
             d="M22 32 L24 40 L26 32 Z"
-            fill="#FFA500"
-            stroke="#FF4500"
+            fill="#9B111E"
+            stroke="#b81423"
             strokeWidth="1"
             className="animate-flame"
           />
@@ -246,9 +246,6 @@ function LaunchIcon({ isActive }: { isActive: boolean }) {
   );
 }
 
-// ----------------------------------------------------
-// Icon mapping
-// ----------------------------------------------------
 const ICONS = {
   1: DiscoveryIcon,
   2: PlanningIcon,
@@ -280,19 +277,19 @@ export default function ProcessCard({
         bg-[#05070c]/70 backdrop-blur-2xl transition-all duration-700
         ${
           isActive
-            ? "border-blue-500/40 shadow-[0_0_35px_rgba(0,210,255,0.14)]"
+            ? "border-[#9B111E]/40 shadow-[0_0_35px_rgba(155,17,30,0.15)]"
             : "border-white/5 shadow-none"
         }
-        hover:scale-[1.01] hover:border-blue-500/30 hover:shadow-[0_0_40px_rgba(0,210,255,0.08)]
+        hover:scale-[1.01] hover:border-[#9B111E]/30
         group overflow-hidden
       `}
     >
       {/* Animated Highlight Sweep Reflection on Active Card */}
       {isActive && (
-        <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-[1200ms] ease-out bg-gradient-to-r from-transparent via-blue-500/10 to-transparent pointer-events-none" />
+        <div className="absolute inset-0 -translate-x-full group-hover:translate-x-full transition-transform duration-[1200ms] ease-out bg-gradient-to-r from-transparent via-[#9B111E]/10 to-transparent pointer-events-none" />
       )}
 
-      {/* CSS Keyframes for custom self-contained SVG animations */}
+      {/* CSS Keyframes */}
       <style>{`
         @keyframes magnifier-scan {
           0% { transform: translate(-1.5px, -1.5px) rotate(0deg); }
@@ -323,7 +320,7 @@ export default function ProcessCard({
 
         @keyframes brackets-pulse {
           0%, 100% { transform: scale(1); opacity: 0.8; }
-          50% { transform: scale(1.08); opacity: 1; filter: drop-shadow(0 0 3px #00d2ff); }
+          50% { transform: scale(1.08); opacity: 1; filter: drop-shadow(0 0 3px #9B111E); }
         }
         .animate-brackets {
           animation: brackets-pulse 2s ease-in-out infinite;
@@ -362,36 +359,31 @@ export default function ProcessCard({
         className="
           relative flex items-center justify-center p-6 
           border-b md:border-b-0 md:border-r border-white/5 
-          bg-black/20 w-full md:w-[160px] shrink-0
+          bg-black/20 w-full md:w-[150px] shrink-0
         "
       >
-        {/* Motherboard integrated circuit microchip element */}
         <div
           className={`
-            relative w-20 h-20 bg-[#070b13] border rounded-lg 
+            relative w-20 h-20 bg-zinc-950 border rounded-lg 
             flex items-center justify-center transition-all duration-700
             ${
               isActive
-                ? "border-blue-400/80 shadow-[0_0_20px_rgba(0,210,255,0.22)]"
+                ? "border-[#9B111E]/80 shadow-[0_0_20px_rgba(155,17,30,0.25)]"
                 : "border-white/10"
             }
           `}
         >
-          {/* Microchip solder pins (Left side) */}
-          <div className="absolute top-[14px] -left-[8px] w-[8px] h-[2.5px] bg-zinc-400 border-t border-zinc-200 rounded-l-sm" />
-          <div className="absolute top-[28px] -left-[8px] w-[8px] h-[2.5px] bg-zinc-400 border-t border-zinc-200 rounded-l-sm" />
-          <div className="absolute top-[42px] -left-[8px] w-[8px] h-[2.5px] bg-zinc-400 border-t border-zinc-200 rounded-l-sm" />
-          <div className="absolute top-[56px] -left-[8px] w-[8px] h-[2.5px] bg-zinc-400 border-t border-zinc-200 rounded-l-sm" />
-          <div className="absolute top-[70px] -left-[8px] w-[8px] h-[2.5px] bg-zinc-400 border-t border-zinc-200 rounded-l-sm" />
+          {/* Solder pins */}
+          <div className="absolute top-[14px] -left-[8px] w-[8px] h-[2.5px] bg-zinc-500 rounded-l-sm" />
+          <div className="absolute top-[28px] -left-[8px] w-[8px] h-[2.5px] bg-zinc-500 rounded-l-sm" />
+          <div className="absolute top-[42px] -left-[8px] w-[8px] h-[2.5px] bg-zinc-500 rounded-l-sm" />
+          <div className="absolute top-[56px] -left-[8px] w-[8px] h-[2.5px] bg-zinc-500 rounded-l-sm" />
 
-          {/* Microchip solder pins (Right side - connects to content card body) */}
-          <div className="absolute top-[14px] -right-[8px] w-[8px] h-[2.5px] bg-zinc-500 border-t border-zinc-300 rounded-r-sm" />
-          <div className="absolute top-[28px] -right-[8px] w-[8px] h-[2.5px] bg-zinc-500 border-t border-zinc-300 rounded-r-sm" />
-          <div className="absolute top-[42px] -right-[8px] w-[8px] h-[2.5px] bg-zinc-500 border-t border-zinc-300 rounded-r-sm" />
-          <div className="absolute top-[56px] -right-[8px] w-[8px] h-[2.5px] bg-zinc-500 border-t border-zinc-300 rounded-r-sm" />
-          <div className="absolute top-[70px] -right-[8px] w-[8px] h-[2.5px] bg-zinc-500 border-t border-zinc-300 rounded-r-sm" />
+          <div className="absolute top-[14px] -right-[8px] w-[8px] h-[2.5px] bg-zinc-600 rounded-r-sm" />
+          <div className="absolute top-[28px] -right-[8px] w-[8px] h-[2.5px] bg-zinc-600 rounded-r-sm" />
+          <div className="absolute top-[42px] -right-[8px] w-[8px] h-[2.5px] bg-zinc-600 rounded-r-sm" />
+          <div className="absolute top-[56px] -right-[8px] w-[8px] h-[2.5px] bg-zinc-600 rounded-r-sm" />
 
-          {/* Animated SVG Icon */}
           <IconComponent isActive={isActive} />
         </div>
       </div>
@@ -405,7 +397,7 @@ export default function ProcessCard({
               w-1.5 h-1.5 rounded-full transition-colors duration-700
               ${
                 isActive
-                  ? "bg-blue-400 animate-pulse shadow-[0_0_8px_#3b82f6]"
+                  ? "bg-[#9B111E] animate-pulse shadow-[0_0_8px_#9B111E]"
                   : "bg-zinc-700"
               }
             `}
@@ -413,7 +405,7 @@ export default function ProcessCard({
           <span
             className={`
               font-mono text-[10px] tracking-[0.2em] uppercase transition-colors duration-700
-              ${isActive ? "text-blue-400" : "text-zinc-500"}
+              ${isActive ? "text-[#9B111E] font-semibold" : "text-zinc-500"}
             `}
           >
             Step 0{step}
@@ -424,7 +416,7 @@ export default function ProcessCard({
         <h3
           className={`
             text-xl font-bold tracking-tight mb-2 transition-colors duration-700
-            ${isActive ? "text-white" : "text-zinc-500"}
+            ${isActive ? "text-white" : "text-zinc-400"}
           `}
         >
           {title}
@@ -434,26 +426,26 @@ export default function ProcessCard({
         <p
           className={`
             text-xs md:text-sm leading-relaxed max-w-xl transition-colors duration-700
-            ${isActive ? "text-zinc-300" : "text-zinc-600"}
+            ${isActive ? "text-zinc-300" : "text-zinc-500"}
           `}
         >
           {description}
         </p>
 
         {/* Action Link */}
-        <a
-          href="#contact"
+        <Link
+          href="/contact"
           className={`
             mt-3 inline-flex items-center gap-1.5 font-mono text-[10px] tracking-widest uppercase transition-all duration-300
             ${
               isActive
-                ? "text-blue-400 hover:text-blue-300 hover:translate-x-1"
+                ? "text-[#9B111E] hover:text-white"
                 : "text-zinc-600 pointer-events-none"
             }
           `}
         >
-          Learn More <span className="text-xs">→</span>
-        </a>
+          Inquire About Step 0{step} <span className="text-xs">&rarr;</span>
+        </Link>
       </div>
     </div>
   );

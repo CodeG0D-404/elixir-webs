@@ -38,250 +38,250 @@ export const SERVICES_DATA: Record<string, ServiceData> = {
       React.Fragment,
       null,
       "Your website is your ",
-      React.createElement("span", { className: "text-zinc-400" }, "#1 sales tool.")
+      React.createElement("span", { className: "text-[#9B111E]" }, "primary sales engine.")
     ),
     subtitle:
-      "Most business websites lose more customers than they win. Yours won't. We build fast, beautiful, conversion-focused websites that make your business look world-class and turn visitors into buyers.",
+      "Most business websites lose potential clients through slow load speeds, cluttered layouts, and confusing messaging. We engineer custom, conversion-focused websites that position your business as an industry leader.",
     description:
-      "Your website is working 24/7 — or it isn't. A slow, generic, or outdated website actively drives customers to your competitors. We design and build premium custom websites that load instantly, rank on Google, and guide visitors toward taking action. Every decision — from layout to copy to speed — is made with one goal: growing your business.",
+      "Your website works around the clock. A slow, generic, or outdated presence sends prospective clients directly to your competitors. At Elixir Webs, we design and build custom websites using Next.js and TypeScript that load in under 2 seconds, rank for buyer-intent search queries, and guide visitors toward booking a call or initiating an inquiry.",
     features: [
       {
-        title: "Conversion-First Design",
+        title: "Conversion-Focused Architecture",
         description:
-          "Every page is designed to guide visitors toward one clear action — enquiry, purchase, or booking.",
+          "Every layout, heading, and call-to-action is structured to guide visitors toward booking a consultation or requesting a quote.",
       },
       {
-        title: "Loads in Under 2 Seconds",
+        title: "Sub-2-Second Load Times",
         description:
-          "Slow websites lose 53% of visitors. Yours will load instantly on any device, anywhere in the world.",
+          "Compiled for global edge CDN networks, ensuring instant rendering across mobile and desktop devices worldwide.",
       },
       {
-        title: "Ranks on Google",
+        title: "Built-In Technical SEO",
         description:
-          "Built with search visibility baked in from day one — structured data, fast load times, and clean architecture.",
+          "Clean semantic markup, OpenGraph social cards, structured JSON-LD schema, and lightning-fast Core Web Vitals.",
       },
       {
-        title: "Easy Content Management",
+        title: "Intuitive Content Control",
         description:
-          "Update your own content without technical help. Add new pages, blog posts, and team members in minutes.",
+          "Easily manage blog articles, case studies, and team profiles without requiring developer intervention for every edit.",
       },
       {
-        title: "Mobile-First Experience",
+        title: "Mobile-First Responsiveness",
         description:
-          "Over 60% of your visitors are on mobile. Your website will look and work flawlessly on every screen size.",
+          "Designed with thumb-friendly navigation and flawless typography across smartphones, tablets, and wide monitors.",
       },
       {
-        title: "Visitor Insights",
+        title: "Analytics & Lead Tracking",
         description:
-          "Know exactly how many people visited, where they came from, and what they did — so you can make better decisions.",
+          "Clear visibility into traffic sources, user engagement, and goal conversion funnels to support data-backed business decisions.",
       },
     ],
     deliverables: [
-      "Custom website design (no templates)",
-      "Mobile-optimised pages",
-      "Search engine ready setup",
-      "Easy content management system",
-      "Visitor analytics dashboard",
-      "30-day post-launch support",
-      "Performance & speed guarantee",
+      "Custom responsive design (100% bespoke, zero templates)",
+      "Mobile-first frontend engineered with Next.js and TypeScript",
+      "Full technical SEO configuration and metadata hierarchy",
+      "Lead capture forms connected to your business email / CRM",
+      "Analytics setup with privacy-compliant visitor telemetry",
+      "30-day post-launch warranty and technical support",
+      "Full source code and repository ownership transfer",
     ],
-    technologies: [],
-    timeline: "4–8 weeks",
-    startingPrice: "From $3,500",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel Edge"],
+    timeline: "3–6 weeks",
+    startingPrice: "Tailored to scope",
     processSteps: [
       {
         step: 1,
-        title: "Business Discovery",
+        title: "Discovery & Requirements",
         description:
-          "We learn your business, your customers, and what success looks like. No assumptions.",
+          "We analyze your business model, customer profiles, and competitive landscape to establish concrete goals.",
       },
       {
         step: 2,
-        title: "Design & Strategy",
+        title: "Design & UX Prototype",
         description:
-          "Custom designs made to match your brand and convert your specific audience — reviewed until perfect.",
+          "Custom wireframes and interactive Figma prototypes reviewed until every screen matches your brand vision.",
       },
       {
         step: 3,
-        title: "Build & Test",
+        title: "Custom Build & QA",
         description:
-          "We build your site and test it rigorously on every device and browser before launch.",
+          "Frontend development, component styling, cross-device testing, and Core Web Vitals optimization.",
       },
       {
         step: 4,
-        title: "Launch & Hand Over",
+        title: "Launch & Handover",
         description:
-          "Go live with zero downtime. We train your team, set up analytics, and stay available post-launch.",
+          "DNS configuration, SSL security setup, analytics verification, and complete team training.",
       },
     ],
   },
 
   "web-applications": {
     id: "web-applications",
-    badge: "// CUSTOM BUSINESS PLATFORMS",
+    badge: "// CUSTOM BUSINESS SOFTWARE",
     title: React.createElement(
       React.Fragment,
       null,
-      "Platforms built around ",
-      React.createElement("span", { className: "text-zinc-400" }, "how you work.")
+      "Platforms engineered around ",
+      React.createElement("span", { className: "text-[#9B111E]" }, "how your business works.")
     ),
     subtitle:
-      "Off-the-shelf software forces your business to adapt to it. We build custom platforms that work exactly the way you and your customers need — eliminating bottlenecks and unlocking new capabilities.",
+      "Off-the-shelf software forces your team to adapt to rigid external workflows. We build custom web applications and internal portals that eliminate operational bottlenecks.",
     description:
-      "Spreadsheets, disconnected tools, and manual processes are holding your growth back. We design and build custom web applications — client portals, operations dashboards, booking systems, partner platforms — that streamline how your business operates and create a premium experience for your customers.",
+      "Disjointed spreadsheets, manual communication, and fragmented software tools slow down growth. Elixir Webs designs and builds secure, scalable web applications — client portals, operations dashboards, inventory systems, and partner platforms — that streamline operations and elevate client trust.",
     features: [
       {
-        title: "Built for Your Business Logic",
+        title: "Tailored Business Logic",
         description:
-          "Every rule, workflow, and exception your business has is handled — not worked around.",
+          "Every operational rule, calculation, approval flow, and custom permission set is accommodated without workarounds.",
       },
       {
-        title: "Real-Time Information",
+        title: "Real-Time Data Visibility",
         description:
-          "Live data your team can act on instantly — inventory, bookings, pipelines, tickets, whatever matters most.",
+          "Live information dashboards allowing management and operational teams to act instantly on orders, leads, and tasks.",
       },
       {
-        title: "Role-Based Access",
+        title: "Role-Based Access Control",
         description:
-          "Admins see everything. Clients see theirs. Staff see what they need. Secure by design.",
+          "Granular permission layers ensuring administrators, staff, clients, and partners access only their authorized views.",
       },
       {
-        title: "Connects Your Tools",
+        title: "Third-Party Tool Integrations",
         description:
-          "Integrates with your CRM, payment processor, calendar, or any other service your business runs on.",
+          "Connect seamlessly with CRMs, payment gateways, messaging APIs, databases, and existing accounting software.",
       },
       {
-        title: "Secure Login & Access",
+        title: "Enterprise-Grade Security",
         description:
-          "Bank-grade authentication protecting your business data and your customers' information.",
+          "Robust session authentication, encrypted data storage, and compliance with modern data privacy standards.",
       },
       {
-        title: "Works on Any Device",
+        title: "Cross-Device Accessibility",
         description:
-          "Whether your team is at a desk or on site, your platform works seamlessly on phone, tablet, or desktop.",
+          "Responsive layouts ensuring your staff and clients can operate seamlessly from office desktops or on-the-go mobile devices.",
       },
     ],
     deliverables: [
-      "Custom platform tailored to your workflow",
-      "User management & access controls",
-      "Third-party service integrations",
-      "Admin management dashboard",
-      "Automated reporting & notifications",
-      "Full documentation & team training",
-      "Ongoing support plan",
+      "Custom web application tailored to your business operations",
+      "Granular user authentication and permission architecture",
+      "Third-party API and payment gateway integrations",
+      "Administrative control dashboard and reporting widgets",
+      "Automated notification pipelines (email, webhooks, SMS)",
+      "Comprehensive system documentation and team training",
+      "Continuous support and scaling maintenance agreement",
     ],
-    technologies: [],
-    timeline: "8–16 weeks",
-    startingPrice: "From $12,000",
+    technologies: ["React", "Next.js", "Node.js", "PostgreSQL", "REST APIs"],
+    timeline: "6–14 weeks",
+    startingPrice: "Tailored to scope",
     processSteps: [
       {
         step: 1,
-        title: "Workflow Discovery",
+        title: "Workflow Audit",
         description:
-          "We map how your business currently runs and identify what a custom platform needs to do.",
+          "We map your existing business processes, data flows, and team interactions to blueprint the platform.",
       },
       {
         step: 2,
-        title: "Experience Design",
+        title: "System Architecture & UI",
         description:
-          "We design every screen and user journey before a single line of work begins.",
+          "We design database schemas, API specs, and high-fidelity screen mockups before writing application code.",
       },
       {
         step: 3,
-        title: "Iterative Build",
+        title: "Sprint-Based Engineering",
         description:
-          "Built in sprints with regular demos — you see progress every two weeks and stay in control.",
+          "Development delivered in bi-weekly milestones with live staging environments for continuous team review.",
       },
       {
         step: 4,
-        title: "Launch & Scale",
+        title: "Deployment & Training",
         description:
-          "Deployed with monitoring, training, and a roadmap for what comes next.",
+          "Production deployment with monitoring telemetry, staff onboarding, and ongoing technical maintenance.",
       },
     ],
   },
 
   "saas-development": {
     id: "saas-development",
-    badge: "// SAAS PRODUCTS",
+    badge: "// SAAS PRODUCT ENGINEERING",
     title: React.createElement(
       React.Fragment,
       null,
-      "Turn your idea into ",
-      React.createElement("span", { className: "text-zinc-400" }, "recurring revenue.")
+      "Turn your product idea into ",
+      React.createElement("span", { className: "text-[#9B111E]" }, "sustainable software revenue.")
     ),
     subtitle:
-      "You have an idea for a software product. We turn it into a real, revenue-generating SaaS business — handling everything from user onboarding and subscription billing to the core product itself.",
+      "Transforming a software vision into a dependable SaaS business requires more than just code. We engineer multi-tenant platforms with automated billing, user onboarding, and scalable architectures.",
     description:
-      "Building a SaaS product is complex. Most ideas fail in execution — poor onboarding, unreliable billing, slow performance, and a product that doesn't retain users. We've done this before. We build SaaS platforms with the right foundations: smooth onboarding that gets users to value fast, billing that runs itself, and a product architecture that can grow with your customer base.",
+      "Building a software product is demanding. Execution challenges — clunky onboarding, unreliable billing, slow queries, and fragile multi-tenancy — often stall viable ideas. Elixir Webs builds SaaS platforms with solid foundations: intuitive onboarding that gets users to immediate value, automated billing, and clean cloud architecture designed to scale.",
     features: [
       {
-        title: "Subscription Billing That Runs Itself",
+        title: "Automated Subscription Billing",
         description:
-          "Automated monthly billing, trial management, upgrades, downgrades, and failed payment recovery.",
+          "Recurring monthly/annual billing, tiered plans, usage tracking, proration, and automated failed payment recovery.",
       },
       {
-        title: "Onboarding That Converts",
+        title: "Frictionless Onboarding",
         description:
-          "Users who reach their first value moment quickly become paying customers. We design that journey.",
+          "Intuitive signup flows and self-guided product walkthroughs designed to maximize trial-to-paid conversion.",
       },
       {
-        title: "Multi-Tier Access",
+        title: "Multi-Tenant Architecture",
         description:
-          "Free, pro, and enterprise plans with the right features and restrictions for each tier.",
+          "Isolated workspace environments, custom organization branding, and secure data separation.",
       },
       {
-        title: "Business Intelligence Dashboard",
+        title: "Business Metrics Dashboard",
         description:
-          "Track MRR, churn, active users, and feature adoption — the numbers that tell you if your product is healthy.",
+          "Real-time visibility into MRR, churn, customer retention, feature usage, and active subscriber health.",
       },
       {
-        title: "White-Label Ready",
+        title: "Customer Developer APIs",
         description:
-          "Offer your product under your clients' brands — opening enterprise deals and agency channels.",
+          "Documented REST endpoints and webhooks allowing your enterprise clients to integrate your tool into their stacks.",
       },
       {
-        title: "API for Your Customers",
+        title: "Scalable Cloud Infrastructure",
         description:
-          "Let your customers connect your product to their own tools, increasing stickiness and LTV.",
+          "Engineered using serverless and containerized services that automatically scale as user demand grows.",
       },
     ],
     deliverables: [
-      "Full SaaS platform",
-      "Automated subscription billing",
-      "User onboarding flow",
-      "Admin & analytics dashboard",
-      "Marketing landing page",
-      "Customer API & documentation",
-      "Launch readiness checklist",
+      "Production-ready SaaS web application",
+      "Automated subscription billing integration",
+      "User authentication and multi-tenant organization logic",
+      "Interactive onboarding flow and user dashboard",
+      "Super-admin oversight and platform metrics panel",
+      "API documentation and webhook infrastructure",
+      "Pre-launch security audit and cloud deployment",
     ],
-    technologies: [],
-    timeline: "12–20 weeks",
-    startingPrice: "From $25,000",
+    technologies: ["Next.js", "TypeScript", "PostgreSQL", "Stripe API", "Node.js"],
+    timeline: "10–18 weeks",
+    startingPrice: "Tailored to scope",
     processSteps: [
       {
         step: 1,
-        title: "Product Strategy",
+        title: "Product Strategy & MVP Scope",
         description:
-          "We define your ideal customer, core value proposition, and monetisation model.",
+          "We define your core value proposition, user personas, monetization model, and lean MVP scope.",
       },
       {
         step: 2,
-        title: "Product Design",
+        title: "UX Architecture & Wireframes",
         description:
-          "User experience design, onboarding flow, and feature set — validated before building.",
+          "We map the customer journey from registration to daily engagement through clickable prototypes.",
       },
       {
         step: 3,
-        title: "MVP Launch",
+        title: "Full-Stack Build",
         description:
-          "Core features, billing, and onboarding — ready to acquire and retain your first customers.",
+          "Engineering core functionality, subscription webhooks, authentication, and database schemas.",
       },
       {
         step: 4,
-        title: "Grow & Iterate",
+        title: "Launch & Customer Iteration",
         description:
-          "Based on real user data, we expand the product to drive retention and reduce churn.",
+          "Deployment with error logging and analytics, preparing your platform to acquire and retain early adopters.",
       },
     ],
   },
@@ -292,421 +292,334 @@ export const SERVICES_DATA: Record<string, ServiceData> = {
     title: React.createElement(
       React.Fragment,
       null,
-      "Stop paying people ",
-      React.createElement("span", { className: "text-zinc-400" }, "to do robot work.")
+      "Automate manual workflows and ",
+      React.createElement("span", { className: "text-[#9B111E]" }, "reclaim team productivity.")
     ),
     subtitle:
-      "Every hour your team spends on repetitive tasks is an hour not spent on growth. We identify the manual work eating your time and money — then automate it so your people can focus on what only humans can do.",
+      "Every hour your staff spends on repetitive data entry, file sorting, and manual follow-ups is an hour lost from business growth. We build practical automations that save time and eliminate errors.",
     description:
-      "AI and automation are not a future trend — they are a present competitive advantage. Businesses that automate lead intake, document processing, customer support, and reporting today are outpacing those that don't. We implement practical, measurable automation that delivers ROI — not proof-of-concept experiments that gather dust.",
+      "Artificial intelligence and automation are practical tools for operational efficiency. Companies that automate lead capture, document processing, internal triaging, and report generation gain a significant advantage in speed and cost. Elixir Webs implements reliable, measurable automations that integrate directly with your existing software stack.",
     features: [
       {
-        title: "Lead Intake & Follow-Up Automation",
+        title: "Automated Lead Intake & Triage",
         description:
-          "Every enquiry captured, qualified, and followed up automatically — no leads slipping through the cracks.",
+          "Capture, validate, score, and route inbound inquiries to the appropriate team members instantly without manual delays.",
       },
       {
-        title: "AI Customer Support Assistant",
+        title: "Document Parsing & Data Extraction",
         description:
-          "Handles common questions 24/7, escalating only the cases that genuinely need a human.",
+          "Automatically parse invoices, contracts, proposals, and forms into structured database records.",
       },
       {
-        title: "Document Processing",
+        title: "Intelligent Customer Query Assistants",
         description:
-          "Contracts, invoices, and forms read and processed automatically — no manual data entry.",
+          "Automate responses to frequent customer questions 24/7, escalating complex inquiries to staff with full context.",
       },
       {
-        title: "Automated Reporting",
+        title: "Automated Management Reporting",
         description:
-          "Weekly and monthly business reports generated and delivered without anyone lifting a finger.",
+          "Compile weekly and monthly operational reports from multiple tools automatically without spreadsheet wrestling.",
       },
       {
-        title: "Workflow Orchestration",
+        title: "Cross-Platform Workflow Sync",
         description:
-          "Multi-step business processes run automatically — approvals, notifications, and handoffs included.",
+          "Connect marketing tools, CRMs, project boards, and accounting software to keep all records synchronized.",
       },
       {
-        title: "Custom AI Assistants",
+        title: "Domain-Specific Knowledge Retrieval",
         description:
-          "AI trained on your business knowledge — your policies, products, pricing, and FAQs.",
+          "Equip your internal staff with an intelligent search console trained on your company SOPs and product catalogs.",
       },
     ],
     deliverables: [
-      "Automated business workflows",
-      "AI assistant trained on your content",
-      "Lead capture & follow-up system",
-      "Document processing automation",
-      "Monitoring & performance dashboard",
-      "Team training & handover",
-      "ROI measurement framework",
+      "Custom business workflow automations",
+      "Document extraction and processing pipelines",
+      "Intelligent lead capture and routing system",
+      "API integrations between your software tools",
+      "Monitoring dashboard with error alerting",
+      "Staff handover training and operational guide",
+      "Ongoing maintenance and pipeline optimization",
     ],
-    technologies: [],
-    timeline: "6–14 weeks",
-    startingPrice: "From $8,000",
+    technologies: ["Python", "Node.js", "REST APIs", "Cloud Functions"],
+    timeline: "4–10 weeks",
+    startingPrice: "Tailored to scope",
     processSteps: [
       {
         step: 1,
-        title: "Process Audit",
+        title: "Operational Audit",
         description:
-          "We map your current manual workflows and identify the highest-ROI automation targets.",
+          "We analyze your team's daily repetitive tasks to identify the highest-return automation opportunities.",
       },
       {
         step: 2,
-        title: "Automation Design",
+        title: "Pipeline Blueprint",
         description:
-          "We design the automation logic, edge cases, and fallback rules — no surprises in production.",
+          "We design the logic trees, error fallbacks, and data validation rules to ensure production reliability.",
       },
       {
         step: 3,
-        title: "Build & Test",
+        title: "Integration & Testing",
         description:
-          "Built and tested rigorously against real scenarios before touching your live business.",
+          "We build and rigorously test workflows against edge cases before integrating with your live business data.",
       },
       {
         step: 4,
-        title: "Deploy & Optimise",
+        title: "Deployment & Monitoring",
         description:
-          "Launched with monitoring dashboards. We track ROI and keep improving over time.",
+          "Launched with real-time alerting and performance dashboards to track time saved and system health.",
       },
     ],
   },
 
   "ui-ux-design": {
     id: "ui-ux-design",
-    badge: "// DESIGN THAT EARNS TRUST",
+    badge: "// DESIGN & USER EXPERIENCE",
     title: React.createElement(
       React.Fragment,
       null,
-      "Design that makes customers ",
-      React.createElement("span", { className: "text-zinc-400" }, "choose you.")
+      "Interfaces that command authority and ",
+      React.createElement("span", { className: "text-[#9B111E]" }, "drive conversions.")
     ),
     subtitle:
-      "People judge your business in 50 milliseconds. A confusing, dated, or generic design sends them straight to a competitor. We create digital experiences that build instant trust and guide visitors toward buying.",
+      "Prospective clients judge your credibility in milliseconds. An outdated or clunky design sends them straight to competitors. We create modern, intuitive digital experiences that build immediate trust.",
     description:
-      "Design is not decoration — it is strategy. Every button placement, colour choice, and piece of copy influences whether a visitor stays, trusts, and converts. We combine user research with premium visual craft to create interfaces that feel effortless to use and make your business look like a category leader.",
+      "Design is an essential business driver. Visual hierarchy, button placement, typography, and spacing directly influence whether a visitor stays, trusts your capability, and reaches out. We unite research, clean aesthetics, and conversion principles to design interfaces that feel effortless to use.",
     features: [
       {
-        title: "Understand Your Customers First",
+        title: "Research-Backed User Journeys",
         description:
-          "We research how your customers think and what they need before designing a single screen.",
+          "We evaluate how your target clients evaluate, navigate, and make decisions before designing screens.",
       },
       {
-        title: "Reduce Drop-Off & Friction",
+        title: "Modern, Minimal Visual Craft",
         description:
-          "Intuitive navigation and clear calls to action that guide visitors toward the outcome you want.",
+          "Inter typography, strict alignment grids, and purposeful ruby accents inspired by leading digital products.",
       },
       {
-        title: "Premium Visual Identity",
+        title: "Frictionless Conversion Pathways",
         description:
-          "Every pixel considered. Your digital presence will look world-class and feel uniquely yours.",
+          "Clear calls-to-action and intuitive information architecture that eliminate cognitive friction.",
       },
       {
-        title: "Test Before You Build",
+        title: "Interactive Clickable Prototypes",
         description:
-          "Interactive prototypes let you experience and refine the design before any work begins.",
+          "Experience and test the exact user flows in Figma before development begins, ensuring complete alignment.",
       },
       {
-        title: "Consistent Across Everything",
+        title: "Comprehensive Design System",
         description:
-          "A design system that keeps your brand consistent whether it's a landing page, app, or email.",
+          "Modular components, typography tokens, and color palettes that keep all present and future assets unified.",
       },
       {
-        title: "Mobile Perfection",
+        title: "Developer-Ready Handoff",
         description:
-          "Designed for every screen size — your customers get the same premium experience on any device.",
+          "Organized Figma files with responsive constraints, auto-layouts, and complete asset exports.",
       },
     ],
     deliverables: [
-      "Customer research & insights report",
-      "Site structure & user journey maps",
-      "Wireframes validated with your team",
-      "Pixel-perfect visual designs",
-      "Interactive clickable prototype",
-      "Brand design system",
-      "Developer-ready design assets",
+      "User journey maps and site architecture blueprint",
+      "Low-fidelity wireframes validating key user flows",
+      "High-fidelity visual UI designs for all breakpoints",
+      "Interactive clickable Figma prototype",
+      "Comprehensive design system with typography and component tokens",
+      "Developer-ready specifications and exported assets",
     ],
-    technologies: [],
-    timeline: "4–10 weeks",
-    startingPrice: "From $6,000",
+    technologies: ["Figma", "Design Tokens", "Auto Layout", "Component Systems"],
+    timeline: "3–8 weeks",
+    startingPrice: "Tailored to scope",
     processSteps: [
       {
         step: 1,
-        title: "Customer Research",
+        title: "User & Competitor Research",
         description:
-          "We study your customers, competitors, and market to design with purpose, not guesswork.",
+          "We study your target customers, industry benchmarks, and brand goals to set design parameters.",
       },
       {
         step: 2,
-        title: "Structure & Flow",
+        title: "Wireframing & Information Flow",
         description:
-          "Information architecture and user journeys mapped and validated before any visuals.",
+          "We map the layout hierarchy and user journeys to ensure clarity before visual styling.",
       },
       {
         step: 3,
-        title: "Visual Design",
+        title: "High-Fidelity Visual Design",
         description:
-          "High-fidelity screens designed with every state, interaction, and responsive layout.",
+          "We craft the final screens, micro-interactions, responsive views, and brand touchpoints.",
       },
       {
         step: 4,
-        title: "Prototype & Handover",
+        title: "Prototyping & Handoff",
         description:
-          "Interactive prototype tested, refined, and handed over with full documentation.",
-      },
-    ],
-  },
-
-  "maintenance-support": {
-    id: "maintenance-support",
-    badge: "// YOUR ONGOING GROWTH PARTNER",
-    title: React.createElement(
-      React.Fragment,
-      null,
-      "Your digital presence, ",
-      React.createElement("span", { className: "text-zinc-400" }, "always at its best.")
-    ),
-    subtitle:
-      "Launching is the beginning, not the end. Security threats evolve, performance drifts, and businesses change. Our retainer plans ensure your digital infrastructure stays fast, secure, and always working for you.",
-    description:
-      "An unmaintained website is a liability. Outdated systems get hacked. Slow pages lose customers. Broken features kill trust. Our ongoing support plans give you a dedicated team monitoring your systems, handling updates, and making improvements — so you never have to worry about your digital infrastructure again.",
-    features: [
-      {
-        title: "24/7 Uptime Monitoring",
-        description:
-          "We know if your site goes down before you do — and we fix it before your customers notice.",
-      },
-      {
-        title: "Security Protection",
-        description:
-          "Proactive security updates and vulnerability patching that keeps your business and customer data safe.",
-      },
-      {
-        title: "Fast Bug Resolution",
-        description:
-          "When something breaks, we fix it fast. Priority response with a dedicated support channel.",
-      },
-      {
-        title: "Monthly Performance Review",
-        description:
-          "A clear monthly report on how your site is performing — with actionable recommendations.",
-      },
-      {
-        title: "Ongoing Improvements",
-        description:
-          "Reserved hours each month to continuously improve, add features, and keep your digital presence growing.",
-      },
-      {
-        title: "4-Hour Critical Response SLA",
-        description:
-          "Guaranteed response time for any production-critical issue — because your business can't wait.",
-      },
-    ],
-    deliverables: [
-      "Monthly health & performance report",
-      "Proactive security monitoring",
-      "Priority bug fix SLA",
-      "Dedicated support channel",
-      "Monthly development hours",
-      "Documented change log",
-      "Annual strategic review",
-    ],
-    technologies: [],
-    timeline: "Monthly retainer",
-    startingPrice: "From $500/mo",
-    processSteps: [
-      {
-        step: 1,
-        title: "System Health Audit",
-        description:
-          "We assess your current digital infrastructure and establish performance baselines.",
-      },
-      {
-        step: 2,
-        title: "Monitoring Setup",
-        description:
-          "Uptime monitoring, error alerts, and security scanning configured and active.",
-      },
-      {
-        step: 3,
-        title: "Retainer Begins",
-        description:
-          "Your support hours are allocated, your channel is open, and your SLA is live.",
-      },
-      {
-        step: 4,
-        title: "Continuous Improvement",
-        description:
-          "Monthly reviews, proactive recommendations, and ongoing improvements that compound over time.",
+          "We deliver interactive prototypes, design system documentation, and complete engineering assets.",
       },
     ],
   },
 
   "seo-growth": {
     id: "seo-growth",
-    badge: "// SEO & ORGANIC GROWTH",
+    badge: "// SEARCH VISIBILITY & SEO",
     title: React.createElement(
       React.Fragment,
       null,
-      "Be found by customers ",
-      React.createElement("span", { className: "text-zinc-400" }, "who are ready to buy.")
+      "Be discovered by clients ",
+      React.createElement("span", { className: "text-[#9B111E]" }, "actively searching for solutions.")
     ),
     subtitle:
-      "If your business isn't appearing when customers search for what you offer, you're handing revenue to competitors. We build sustainable search visibility that compounds month over month.",
+      "If your business doesn't appear when high-intent buyers search for what you offer, you are conceding revenue to competitors. We build technical and content foundations that compound organic search traffic.",
     description:
-      "Paid ads stop the moment you stop paying. SEO builds an asset. We craft search strategies that get your business ranking for the exact queries your ideal customers type when they're ready to buy — turning Google into your most consistent lead generation channel.",
+      "Paid advertising stops the moment you pause the budget. Sustainable organic search visibility builds an enduring business asset. Elixir Webs crafts technical SEO foundations and content architectures designed to capture buyer-intent searches — positioning your business in front of customers who are ready to engage.",
     features: [
       {
-        title: "Buyer-Intent Keyword Strategy",
+        title: "Buyer-Intent Keyword Research",
         description:
-          "We identify the exact searches your best customers make — and position you to win them.",
+          "We identify the exact search queries prospective clients use when evaluating solutions in your sector.",
       },
       {
-        title: "Technical SEO Foundation",
+        title: "Technical SEO Infrastructure",
         description:
-          "Speed, structure, and signals that tell Google your site deserves to rank above the competition.",
+          "Core Web Vitals tuning, clean URL structures, XML sitemaps, canonical tags, and structured schema markup.",
       },
       {
-        title: "Content That Ranks & Converts",
+        title: "Content Strategy & Information Architecture",
         description:
-          "Pages and articles designed to rank for valuable searches and turn that traffic into enquiries.",
+          "Structuring service pages and educational articles to address high-value customer questions and rank authoritatively.",
       },
       {
-        title: "Local Search Domination",
+        title: "Mobile Usability & Speed Optimization",
         description:
-          "Own your local market — Google Maps, local pack listings, and area-specific search results.",
+          "Ensuring instant page response times on mobile devices — an essential signal for Google search ranking.",
       },
       {
-        title: "Authority Building",
+        title: "Local Search Visibility",
         description:
-          "Legitimate link acquisition that builds your domain's credibility and improves every page's rankings.",
+          "Optimizing Google Business profiles and local search presence for companies targeting regional clients.",
       },
       {
-        title: "Monthly Progress Reporting",
+        title: "Transparent Performance Reporting",
         description:
-          "Clear monthly reports on ranking improvements, organic traffic growth, and leads generated.",
+          "Clear periodic reporting tracking keyword rankings, search impressions, organic traffic, and lead inquiries.",
       },
     ],
     deliverables: [
-      "Full SEO audit & opportunity report",
-      "Keyword strategy document",
-      "On-page optimisation",
-      "Technical SEO fixes",
-      "Content creation & publishing",
-      "Local SEO setup",
-      "Monthly ranking & traffic report",
+      "Comprehensive technical SEO audit and fix plan",
+      "Targeted keyword strategy document",
+      "On-page optimization across core service pages",
+      "Structured data and JSON-LD schema implementation",
+      "Content publishing roadmap",
+      "Google Search Console & Analytics configuration",
+      "Monthly search visibility and progress reporting",
     ],
-    technologies: [],
-    timeline: "3–6 month campaigns",
-    startingPrice: "From $1,500/mo",
+    technologies: ["Google Search Console", "Schema.org", "Technical Audit Tools"],
+    timeline: "Monthly retainer & ongoing",
+    startingPrice: "Tailored to scope",
     processSteps: [
       {
         step: 1,
-        title: "SEO Audit",
+        title: "Technical Health Audit",
         description:
-          "Full audit of your current rankings, technical health, competitors, and growth opportunities.",
+          "We audit your current domain, indexation status, site speed, and search visibility bottlenecks.",
       },
       {
         step: 2,
-        title: "Strategy & Keyword Plan",
+        title: "Keyword & Topic Mapping",
         description:
-          "We define the keywords and content strategy that will drive the most qualified traffic.",
+          "We map high-intent queries to your service offerings and build a content prioritization plan.",
       },
       {
         step: 3,
-        title: "Optimise & Create",
+        title: "Implementation & Technical Tuning",
         description:
-          "On-page fixes, content publishing, and authority building executed systematically.",
+          "We apply on-page metadata, fix crawl issues, optimize site performance, and configure schemas.",
       },
       {
         step: 4,
-        title: "Track & Compound",
+        title: "Tracking & Ongoing Growth",
         description:
-          "Monthly reporting, continuous optimisation, and a strategy that compounds over time.",
+          "We monitor search indexing, analyze user engagement, and continuously refine rankings.",
       },
     ],
   },
 
   "brand-identity": {
     id: "brand-identity",
-    badge: "// BRAND IDENTITY & STRATEGY",
+    badge: "// BRANDING & CREATIVE DESIGN",
     title: React.createElement(
       React.Fragment,
       null,
-      "A brand that makes people ",
-      React.createElement("span", { className: "text-zinc-400" }, "remember you.")
+      "A distinctive visual brand that ",
+      React.createElement("span", { className: "text-[#9B111E]" }, "commands authority.")
     ),
     subtitle:
-      "Generic brands compete on price. Strong brands command premium positioning. We build visual identities that make your business instantly recognisable, credible, and impossible to confuse with anyone else.",
+      "Generic branding forces companies to compete on price. Strong, consistent brands command trust and higher value. We build cohesive visual identity systems that make your business instantly recognizable.",
     description:
-      "Your brand is not just your logo — it's the feeling customers get at every touchpoint. It's why some businesses charge 3x more and still win the deal. We create brand identity systems that communicate expertise, build immediate trust, and make you the obvious choice in your market.",
+      "Your brand is more than just a logo — it is the impression left across every client touchpoint. A clear, disciplined brand identity communicates professionalism, commands respect, and positions your company as a leader. We design modern brand systems that align your visual presence with your true expertise.",
     features: [
       {
-        title: "Logo & Visual Identity",
+        title: "Distinctive Logo Suite",
         description:
-          "A distinctive mark that represents your business clearly and looks exceptional at any size.",
+          "Primary logos, responsive marks, and favicon variants crafted for clarity across screens and print.",
       },
       {
         title: "Brand Strategy & Positioning",
         description:
-          "A clear articulation of who you serve, how you're different, and why customers should choose you.",
+          "A clear definition of your unique value proposition, ideal customer profile, and market differentiation.",
       },
       {
-        title: "Colour & Typography System",
+        title: "Cohesive Typography & Color System",
         description:
-          "A professional visual language applied consistently across every customer touchpoint.",
+          "Carefully curated font scales and minimalist color palettes that express modern technical confidence.",
       },
       {
-        title: "Brand Voice & Messaging",
+        title: "Tone of Voice & Messaging",
         description:
-          "The words, tone, and key messages that resonate with your ideal customers.",
+          "Core messaging guidelines ensuring your company communicates with clarity, confidence, and professionalism.",
       },
       {
-        title: "Marketing Assets",
+        title: "Digital Collateral & Templates",
         description:
-          "Business cards, email signatures, social media templates, and presentation decks — all on-brand.",
+          "Presentation slide templates, social media banners, email signatures, and document headers.",
       },
       {
-        title: "Brand Guidelines",
+        title: "Comprehensive Brand Guidelines",
         description:
-          "A comprehensive guide so your team and partners always represent your brand correctly.",
+          "A complete reference document ensuring your team and partners represent your brand consistently.",
       },
     ],
     deliverables: [
-      "Brand strategy document",
-      "Logo suite (all formats & variations)",
-      "Colour & typography system",
-      "Brand voice & messaging guide",
-      "Marketing asset templates",
-      "Brand guidelines document",
-      "Organised asset delivery",
+      "Brand strategy and positioning overview",
+      "Logo suite in vector, web, and print formats",
+      "Typography and color specifications",
+      "Brand voice and messaging guidelines",
+      "Digital collateral templates (presentations, headers, social)",
+      "Comprehensive PDF brand guidelines manual",
     ],
-    technologies: [],
+    technologies: ["Vector Design", "Typography Systems", "Figma Design"],
     timeline: "3–6 weeks",
-    startingPrice: "From $4,500",
+    startingPrice: "Tailored to scope",
     processSteps: [
       {
         step: 1,
         title: "Brand Discovery",
         description:
-          "We explore your business, your customers, your competition, and what you stand for.",
+          "We explore your business mission, customer expectations, and competitive differentiation.",
       },
       {
         step: 2,
-        title: "Strategy & Direction",
+        title: "Concept Exploration",
         description:
-          "Brand positioning, messaging framework, and visual direction — presented before design begins.",
+          "We present structured moodboards and visual directions for discussion and refinement.",
       },
       {
         step: 3,
-        title: "Identity Design",
+        title: "Identity Refinement",
         description:
-          "Logo concepts, colour palette, and typography — refined through structured feedback rounds.",
+          "We finalize the logo suite, typography hierarchy, and color tokens through collaborative review.",
       },
       {
         step: 4,
-        title: "Delivery & Rollout",
+        title: "Asset Delivery & Guidelines",
         description:
-          "Final assets delivered with guidelines, templates, and an action plan for rollout.",
+          "Complete asset packages delivered alongside an organized brand manual for company-wide use.",
       },
     ],
   },
@@ -717,81 +630,166 @@ export const SERVICES_DATA: Record<string, ServiceData> = {
     title: React.createElement(
       React.Fragment,
       null,
-      "Turn your store into a ",
-      React.createElement("span", { className: "text-zinc-400" }, "revenue engine.")
+      "Frictionless online stores built for ",
+      React.createElement("span", { className: "text-[#9B111E]" }, "repeat revenue.")
     ),
     subtitle:
-      "Most online stores lose sales at every step — slow loading, confusing checkout, no trust signals. We build e-commerce experiences that remove every barrier between your customer and their purchase.",
+      "Most e-commerce websites lose customers at every step: slow loading times, clunky product browsing, and complicated checkout flows. We engineer fast, intuitive stores that convert visitors into buyers.",
     description:
-      "The difference between a mediocre online store and a great one is not the platform — it's the experience. We design and build e-commerce stores that load fast, present products beautifully, make checkout frictionless, and bring customers back. Whether you're launching a new store or fixing a failing one, we treat your store as the revenue-generating business it should be.",
+      "The difference between an average online store and a high-performing one lies in the details of the shopping experience. We design and build modern e-commerce stores that load instantly, display products cleanly, make purchasing effortless, and keep customers returning. We treat your store as the commercial business engine it is.",
     features: [
       {
-        title: "Conversion-Optimised Checkout",
+        title: "Conversion-Optimized Checkout",
         description:
-          "A frictionless buying experience that reduces cart abandonment and increases completed orders.",
+          "Streamlined, one-page or multi-step checkout flows designed to minimize abandoned carts.",
       },
       {
-        title: "Product Discovery & Search",
+        title: "Fast Product Discovery",
         description:
-          "Customers find what they're looking for fast — with smart filtering, search, and recommendations.",
-      },
-      {
-        title: "Trust Signals Throughout",
-        description:
-          "Reviews, guarantees, security badges, and social proof placed where they make the biggest impact.",
+          "Instant search, intuitive collection filtering, and structured product categorization.",
       },
       {
         title: "Mobile Shopping Excellence",
         description:
-          "Designed for thumb-friendly browsing and one-tap checkout on every mobile device.",
+          "Engineered for thumb-friendly navigation and one-tap payment options on every mobile device.",
+      },
+      {
+        title: "Secure Payment Integrations",
+        description:
+          "Integration with trusted payment gateways supporting cards, UPI, digital wallets, and international currencies.",
       },
       {
         title: "Inventory & Order Management",
         description:
-          "A clean backend that makes managing products, stock levels, and orders effortless.",
+          "A clean, straightforward backend making product catalog updates, stock tracking, and fulfillment easy.",
       },
       {
-        title: "Repeat Purchase Automation",
+        title: "Customer Retention Automation",
         description:
-          "Automated emails for abandoned carts, post-purchase follow-ups, and loyalty incentives.",
+          "Automated transactional emails for order confirmations, shipping updates, and cart recovery.",
       },
     ],
     deliverables: [
-      "Custom e-commerce store design",
-      "Product catalogue setup",
-      "Payment gateway integration",
-      "Inventory management system",
-      "Abandoned cart recovery",
-      "Analytics & conversion tracking",
-      "Staff training & documentation",
+      "Custom e-commerce store frontend and backend setup",
+      "Product catalog and collection organization",
+      "Payment gateway and shipping carrier integrations",
+      "Mobile-optimized cart and checkout experience",
+      "Automated transactional notification templates",
+      "Analytics and conversion funnel tracking setup",
+      "Staff administration training and operational guide",
     ],
-    technologies: [],
-    timeline: "6–12 weeks",
-    startingPrice: "From $7,500",
+    technologies: ["Next.js", "Headless Commerce", "Payment APIs", "Tailwind CSS"],
+    timeline: "5–12 weeks",
+    startingPrice: "Tailored to scope",
     processSteps: [
       {
         step: 1,
-        title: "Store Audit & Strategy",
+        title: "Commerce Strategy",
         description:
-          "We analyse your current store (or plan), identify conversion barriers, and design the fix.",
+          "We analyze your product catalog, shipping flows, payment needs, and target customer habits.",
       },
       {
         step: 2,
-        title: "Experience Design",
+        title: "Store UX & Product Design",
         description:
-          "Every product page, category, and checkout step designed to maximise conversion.",
+          "We design product pages, catalog filters, cart drawers, and checkout screens for optimal conversion.",
       },
       {
         step: 3,
-        title: "Build & Integrate",
+        title: "Development & Integrations",
         description:
-          "Store built with payments, inventory, and automation connected and tested thoroughly.",
+          "Building the store, connecting payment gateways, configuring taxes, and testing purchase flows.",
       },
       {
         step: 4,
-        title: "Launch & Optimise",
+        title: "Testing & Live Launch",
         description:
-          "Live with tracking in place — we monitor performance and improve conversion continuously.",
+          "Complete end-to-end checkout stress testing, staff training, and zero-downtime deployment.",
+      },
+    ],
+  },
+
+  "maintenance-support": {
+    id: "maintenance-support",
+    badge: "// ONGOING SUPPORT & PARTNERSHIP",
+    title: React.createElement(
+      React.Fragment,
+      null,
+      "Your digital infrastructure, ",
+      React.createElement("span", { className: "text-[#9B111E]" }, "always fast, secure, and reliable.")
+    ),
+    subtitle:
+      "Launching your platform is just the beginning. Security threats evolve, APIs update, and business needs shift. Our ongoing maintenance retainers keep your digital assets monitored, updated, and performing at their peak.",
+    description:
+      "An unmaintained website or application is a business risk. Outdated code accumulates vulnerabilities, performance drifts, and broken third-party integrations cost sales. Our maintenance and support plans give you dedicated technical coverage — monitoring systems, applying proactive updates, and making iterative improvements so you never worry about downtime.",
+    features: [
+      {
+        title: "Proactive Uptime & Health Monitoring",
+        description:
+          "Automated 24/7 monitoring detects outages or errors instantly before your customers are impacted.",
+      },
+      {
+        title: "Regular Security & Dependency Updates",
+        description:
+          "Systematic dependency patching, SSL renewals, and vulnerability testing to keep platforms secure.",
+      },
+      {
+        title: "Rapid Bug Resolution SLA",
+        description:
+          "Guaranteed turnaround times for critical issues through a direct technical communication channel.",
+      },
+      {
+        title: "Dedicated Monthly Improvement Hours",
+        description:
+          "Reserved development hours each month for adding new features, refining copy, and improving workflows.",
+      },
+      {
+        title: "Monthly Performance Audits",
+        description:
+          "Regular reviews of Core Web Vitals, page load speeds, and database query health with actionable recommendations.",
+      },
+      {
+        title: "Automated Off-Site Backups",
+        description:
+          "Frequent backups stored in secure, redundant locations with verified one-click recovery protocols.",
+      },
+    ],
+    deliverables: [
+      "24/7 uptime and performance monitoring setup",
+      "Routine security updates and dependency maintenance",
+      "Direct technical support channel with priority SLA",
+      "Dedicated monthly engineering and design hours",
+      "Monthly health, uptime, and performance report",
+      "Regular off-site database and asset backups",
+      "Periodic strategic reviews to plan future roadmap items",
+    ],
+    technologies: ["Uptime Monitoring", "Automated CI/CD", "Security Patching"],
+    timeline: "Monthly retainer",
+    startingPrice: "Tailored to scope",
+    processSteps: [
+      {
+        step: 1,
+        title: "Baseline System Audit",
+        description:
+          "We examine your current platform architecture, code health, security posture, and server setup.",
+      },
+      {
+        step: 2,
+        title: "Monitoring Configuration",
+        description:
+          "We deploy real-time uptime checks, SSL monitors, and alerting webhooks for our engineering team.",
+      },
+      {
+        step: 3,
+        title: "Support Channel Activation",
+        description:
+          "Your direct communication channel is opened, monthly hours are allocated, and response SLAs are active.",
+      },
+      {
+        step: 4,
+        title: "Continuous Maintenance & Growth",
+        description:
+          "Proactive monthly updates, bug fixes, performance monitoring, and collaborative feature enhancements.",
       },
     ],
   },
@@ -803,63 +801,63 @@ export const SERVICES_LIST = [
     id: "website-development",
     href: "/services/website-development",
     title: "Website Development",
-    desc: "Your #1 sales tool, built to convert visitors into customers.",
+    desc: "Your primary sales engine, built to convert visitors into active clients.",
     icon: "Globe",
   },
   {
     id: "web-applications",
     href: "/services/web-applications",
     title: "Web Applications",
-    desc: "Custom platforms built around exactly how your business works.",
+    desc: "Custom platforms and portals built around exactly how your business operates.",
     icon: "Layout",
   },
   {
     id: "saas-development",
     href: "/services/saas-development",
     title: "SaaS Development",
-    desc: "Turn your software idea into recurring, scalable revenue.",
+    desc: "Multi-tenant software products engineered for recurring revenue and scalability.",
     icon: "Layers",
   },
   {
     id: "ai-automation",
     href: "/services/ai-automation",
     title: "AI & Automation",
-    desc: "Eliminate manual work and let your team focus on growth.",
+    desc: "Eliminate manual friction and let your team focus on high-value business growth.",
     icon: "Cpu",
   },
   {
     id: "ui-ux-design",
     href: "/services/ui-ux-design",
     title: "UI/UX Design",
-    desc: "Design that builds trust instantly and drives customers to act.",
-    icon: "Figma",
+    desc: "Minimal, research-backed interfaces that build instant trust and drive action.",
+    icon: "Palette",
   },
   {
     id: "seo-growth",
     href: "/services/seo-growth",
     title: "SEO & Organic Growth",
-    desc: "Rank for buyer-intent searches and compound inbound leads.",
+    desc: "Technical foundation and content strategy to rank for buyer-intent queries.",
     icon: "TrendingUp",
   },
   {
     id: "brand-identity",
     href: "/services/brand-identity",
     title: "Brand Identity",
-    desc: "A brand that commands authority and earns immediate trust.",
-    icon: "Palette",
+    desc: "A cohesive brand and visual system that commands authority in your market.",
+    icon: "Sparkles",
   },
   {
     id: "ecommerce",
     href: "/services/ecommerce",
     title: "E-Commerce Solutions",
-    desc: "Remove every barrier between your customer and their purchase.",
+    desc: "Fast, frictionless online stores designed for smooth checkout and repeat sales.",
     icon: "ShoppingBag",
   },
   {
     id: "maintenance-support",
     href: "/services/maintenance-support",
     title: "Maintenance & Support",
-    desc: "Your digital infrastructure, always fast, secure, and growing.",
+    desc: "Dedicated ongoing technical support keeping your systems fast, secure, and reliable.",
     icon: "Shield",
   },
 ];

@@ -5,6 +5,8 @@ import TerminalCapabilities from "@/components/homepage/TerminalCapabilities";
 import OutcomesShowcase from "@/components/homepage/OutcomesShowcase";
 import Lifecycle from "@/components/homepage/Lifecycle";
 import WhyElixir from "@/components/WhyElixir";
+import FounderSpotlight from "@/components/homepage/FounderSpotlight";
+import HomeContactSection from "@/components/homepage/HomeContactSection";
 
 export default function Home() {
   return (
@@ -16,6 +18,8 @@ export default function Home() {
       <OutcomesShowcase />
       <Lifecycle />
       <WhyElixir />
+      <FounderSpotlight />
+      <HomeContactSection />
     </>
   );
 }

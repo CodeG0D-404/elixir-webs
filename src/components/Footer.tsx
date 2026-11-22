@@ -5,7 +5,6 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
 import {
-  ArrowRight,
   Home,
   Layers3,
   Mail,
@@ -14,6 +13,7 @@ import {
   Globe,
 } from "lucide-react";
 import { SiGithub, SiInstagram, SiX } from "react-icons/si";
+import { PHONE_NUMBERS, CONTACT_EMAIL, LOCATION_STRING } from "@/data/contact";
 
 export default function Footer() {
   const pathname = usePathname();
@@ -70,7 +70,7 @@ export default function Footer() {
 
               <p className="mt-6 max-w-sm text-sm leading-relaxed text-zinc-400">
                 Premium digital studio engineering high-performance websites,
-                SaaS platforms, AI automation, and bespoke software for ambitious companies.
+                web applications, SaaS platforms, and digital solutions for growing businesses.
               </p>
 
               <div className="mt-8 flex items-center gap-3">
@@ -123,6 +123,11 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link href="/services/ui-ux-design" className="transition-colors hover:text-white">
+                    UI / UX Design
+                  </Link>
+                </li>
+                <li>
                   <Link href="/services/seo-growth" className="transition-colors hover:text-white">
                     SEO & Organic Growth
                   </Link>
@@ -157,8 +162,14 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link href="/meet-the-founders" className="inline-flex items-center gap-1.5 text-zinc-200 transition-colors hover:text-[#9B111E]">
+                    <span>Meet the Founders</span>
+                    <span className="font-mono text-[10px] text-[#9B111E] font-semibold">&rarr;</span>
+                  </Link>
+                </li>
+                <li>
                   <Link href="/portfolio" className="transition-colors hover:text-white">
-                    Portfolio
+                    Selected Work
                   </Link>
                 </li>
                 <li>
@@ -172,8 +183,18 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link href="/technologies" className="transition-colors hover:text-white">
+                    Technologies
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/industries" className="transition-colors hover:text-white">
+                    Industries
+                  </Link>
+                </li>
+                <li>
                   <Link href="/blog" className="transition-colors hover:text-white">
-                    Blog
+                    Insights & Blog
                   </Link>
                 </li>
                 <li>
@@ -184,42 +205,48 @@ export default function Footer() {
               </ul>
             </div>
 
-            {/* Resources / Expertise */}
+            {/* Direct Contact & Phone Numbers */}
             <div>
               <h4 className="mb-4 font-mono text-xs tracking-[0.2em] text-zinc-500 uppercase">
-                // Expertise
+                // Direct Contact
               </h4>
-              <ul className="space-y-2.5 text-sm text-zinc-400">
-                <li>
-                  <Link href="/industries" className="transition-colors hover:text-white">
-                    Industries
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/ui-ux-design" className="transition-colors hover:text-white">
-                    UI / UX Design
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/faq" className="transition-colors hover:text-white">
-                    FAQ
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/contact" className="transition-colors hover:text-white">
-                    Contact Studio
-                  </Link>
-                </li>
-              </ul>
-
-              <div className="mt-8 pt-4 border-t border-white/5 space-y-2 text-xs text-zinc-500">
-                <div className="flex items-center gap-2">
-                  <Mail size={13} className="text-[#9B111E]" />
-                  <span>hello@elixirwebs.com</span>
+              <div className="space-y-3.5 text-sm text-zinc-400">
+                <div>
+                  <a
+                    href={`mailto:${CONTACT_EMAIL}`}
+                    className="inline-flex items-center gap-2 text-zinc-300 transition-colors hover:text-[#9B111E]"
+                  >
+                    <Mail size={14} className="text-[#9B111E]" />
+                    <span>{CONTACT_EMAIL}</span>
+                  </a>
                 </div>
-                <div className="flex items-center gap-2">
-                  <Globe size={13} className="text-zinc-500" />
-                  <span>Worldwide Remote Studio</span>
+
+                <div className="pt-2 border-t border-white/5">
+                  <span className="font-mono text-[11px] text-zinc-500 uppercase tracking-widest block mb-2.5">
+                    // DIRECT CALL LINES
+                  </span>
+                  <div className="space-y-2 font-mono text-xs">
+                    {PHONE_NUMBERS.map((phone) => (
+                      <a
+                        key={phone.number}
+                        href={phone.tel}
+                        className="group flex items-center justify-between rounded-lg border border-white/5 bg-white/[0.02] px-3 py-2 text-zinc-300 transition-all hover:border-[#9B111E]/40 hover:bg-[#9B111E]/5 hover:text-white"
+                      >
+                        <div className="flex items-center gap-2">
+                          <Phone size={12} className="text-[#9B111E] group-hover:scale-110 transition-transform" />
+                          <span>{phone.formatted}</span>
+                        </div>
+                        <span className="text-[10px] text-zinc-500 group-hover:text-[#9B111E]">
+                          CALL
+                        </span>
+                      </a>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-2 pt-2 text-xs text-zinc-500">
+                  <Globe size={13} />
+                  <span>{LOCATION_STRING}</span>
                 </div>
               </div>
             </div>
@@ -228,7 +255,7 @@ export default function Footer() {
           {/* Bottom Bar */}
           <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-white/5 pt-8 text-xs text-zinc-500 md:flex-row">
             <span>
-              © {new Date().getFullYear()} Elixir Webs Studio. All rights reserved.
+              &copy; {new Date().getFullYear()} Elixir Webs Studio. All rights reserved.
             </span>
 
             <div className="flex gap-6">

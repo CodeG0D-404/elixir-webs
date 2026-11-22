@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import HeroCanvas from "../hero3d/HeroCanvas";
 import HeroVisual from "../hero3d/HeroVisual";
 import Link from "next/link";
-import { ArrowUpRight, ShieldCheck, Zap, Terminal, Sparkles, Activity } from "lucide-react";
+import { ArrowUpRight, ShieldCheck, Zap, Sparkles, CheckCircle2 } from "lucide-react";
 
 export default function HeroV2() {
   return (
@@ -29,45 +29,46 @@ export default function HeroV2() {
           {/* ── Left Column: Editorial Technical Text & CTAs ── */}
           <div className="lg:col-span-6 xl:col-span-6 flex flex-col justify-center">
             
-            {/* Version & System Status Pill */}
+            {/* Studio Identity Pill */}
             <motion.div
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="inline-flex items-center gap-3 px-3.5 py-1.5 rounded-full border border-white/10 bg-zinc-950/80 backdrop-blur-md mb-6 w-fit shadow-2xl"
+              className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-white/10 bg-zinc-950/80 backdrop-blur-md mb-6 w-fit shadow-2xl"
             >
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#9B111E] opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-[#9B111E]" />
               </span>
               <span className="font-mono text-[11px] tracking-[0.2em] text-zinc-300 uppercase font-semibold">
-                ELIXIR ENGINE v2.4 // ONLINE
+                ELIXIR WEBS // MODERN DIGITAL STUDIO
               </span>
             </motion.div>
 
-            {/* High-Impact Headline */}
+            {/* High-Impact Clear Headline answering Who & What */}
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.1 }}
-              className="text-4xl sm:text-6xl lg:text-[4.5rem] xl:text-[5.25rem] font-extrabold tracking-tight leading-[0.92] uppercase select-none font-sans"
+              className="text-4xl sm:text-5xl lg:text-6xl xl:text-[4.25rem] font-extrabold tracking-tight leading-[1.02] select-none font-sans"
             >
-              WE ENGINEER <br />
+              HIGH-PERFORMANCE WEBSITES &{" "}
               <span className="text-[#9B111E] text-glow-ruby relative">
-                DIGITAL ARCHITECTURE
-              </span> <br />
-              FOR THE AMBITIOUS.
+                DIGITAL PLATFORMS
+              </span>{" "}
+              BUILT FOR BUSINESS GROWTH.
             </motion.h1>
 
-            {/* Subheadline Copy */}
+            {/* Subheadline answering Who We Help & Why Contact Us */}
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.7, delay: 0.2 }}
-              className="mt-6 max-w-xl text-base sm:text-lg text-zinc-400 font-normal leading-relaxed"
+              className="mt-6 max-w-xl text-base sm:text-lg text-zinc-300 font-normal leading-relaxed"
             >
-              Bespoke web applications, enterprise digital platforms, and ultra-scalable software systems.
-              Engineered with zero bloat, sub-100ms global latency, and uncompromising design precision.
+              We partner with founders, growing businesses, and established companies to design,
+              engineer, and scale custom websites, web applications, SaaS platforms, and business automation.
+              No bloated templates, no junior handoffs — just precision engineering and measurable outcomes.
             </motion.p>
 
             {/* Interactive CTAs */}
@@ -98,12 +99,12 @@ export default function HeroV2() {
                   overflow-hidden
                 "
               >
-                <span>INITIATE PROJECT</span>
+                <span>START A PROJECT</span>
                 <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
 
-              <a
-                href="#work"
+              <Link
+                href="/portfolio"
                 className="
                   inline-flex items-center gap-2
                   px-7 py-4
@@ -125,11 +126,11 @@ export default function HeroV2() {
                   cursor-pointer
                 "
               >
-                <span>EXPLORE ARCHITECTURE</span>
-              </a>
+                <span>VIEW SELECTED WORK</span>
+              </Link>
             </motion.div>
 
-            {/* Micro Specs Tags */}
+            {/* Value Highlights */}
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -137,18 +138,18 @@ export default function HeroV2() {
               className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono text-zinc-400 border-t border-white/5 pt-5"
             >
               <span className="flex items-center gap-2">
-                <Sparkles className="w-3.5 h-3.5 text-[#9B111E]" />
-                Sub-2s Page Loads
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#9B111E]" />
+                100% Custom Engineering
               </span>
               <span className="text-zinc-600">•</span>
               <span className="flex items-center gap-2">
-                <Activity className="w-3.5 h-3.5 text-[#9B111E]" />
-                Sub-100ms Latency
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#9B111E]" />
+                Direct Founder Involvement
               </span>
               <span className="text-zinc-600">•</span>
               <span className="flex items-center gap-2">
-                <ShieldCheck className="w-3.5 h-3.5 text-[#9B111E]" />
-                Custom-Crafted UX
+                <CheckCircle2 className="w-3.5 h-3.5 text-[#9B111E]" />
+                Zero Template Bloat
               </span>
             </motion.div>
 
@@ -167,47 +168,47 @@ export default function HeroV2() {
         </div>
       </div>
 
-      {/* Hardware Telemetry & Performance Stats Bar */}
+      {/* Engineering Benchmarks Bar */}
       <div className="border-t border-white/10 bg-zinc-950/70 backdrop-blur-xl py-6 relative z-10">
         <div className="container-elixir">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 lg:gap-8">
             
             <div className="flex flex-col gap-1 border-l-2 border-[#9B111E] pl-4">
               <span className="font-mono text-[10px] tracking-widest text-zinc-500 uppercase">
-                {"// PERFORMANCE INDEX"}
+                {"// PAGE PERFORMANCE"}
               </span>
               <span className="font-mono text-base lg:text-lg font-bold text-white flex items-center gap-2">
-                99.8 / 100
-                <span className="text-[10px] font-normal text-emerald-400 font-mono">Lighthouse</span>
+                Sub-2s Loads
+                <span className="text-[10px] font-normal text-emerald-400 font-mono">Global Edge</span>
               </span>
             </div>
 
             <div className="flex flex-col gap-1 border-l-2 border-white/20 pl-4">
               <span className="font-mono text-[10px] tracking-widest text-zinc-500 uppercase">
-                {"// GLOBAL EDGE TIME"}
+                {"// ARCHITECTURE"}
               </span>
               <span className="font-mono text-base lg:text-lg font-bold text-white flex items-center gap-2">
-                &lt; 32ms Avg
-                <span className="text-[10px] font-normal text-emerald-400 font-mono">Worldwide</span>
+                Next.js & TypeScript
+                <span className="text-[10px] font-normal text-emerald-400 font-mono">Clean Code</span>
               </span>
             </div>
 
             <div className="flex flex-col gap-1 border-l-2 border-[#9B111E] pl-4">
               <span className="font-mono text-[10px] tracking-widest text-zinc-500 uppercase">
-                {"// ARCHITECTURE"}
+                {"// LEADERSHIP"}
               </span>
               <span className="font-mono text-base lg:text-lg font-bold text-white">
-                Zero-Bloat Edge
+                Direct Founder Access
               </span>
             </div>
 
             <div className="flex flex-col gap-1 border-l-2 border-white/20 pl-4">
               <span className="font-mono text-[10px] tracking-widest text-zinc-500 uppercase">
-                {"// UPTIME GUARANTEE"}
+                {"// IP & SOURCE CODE"}
               </span>
               <span className="font-mono text-base lg:text-lg font-bold text-white flex items-center gap-2">
-                99.99% SLA
-                <span className="text-[10px] font-normal text-emerald-400 font-mono">Enterprise</span>
+                100% Ownership
+                <span className="text-[10px] font-normal text-emerald-400 font-mono">Zero Lock-in</span>
               </span>
             </div>
 
@@ -217,4 +218,3 @@ export default function HeroV2() {
     </section>
   );
 }
-
