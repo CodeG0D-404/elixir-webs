@@ -26,5 +26,5 @@ export const PHONE_NUMBERS: ContactPhoneNumber[] = [
   },
 ];
 
-export const CONTACT_EMAIL = "hello@elixirwebs.com";
+export const CONTACT_EMAIL = "info@elixirwebs.com";
 export const LOCATION_STRING = "India · Working Worldwide";

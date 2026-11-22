@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, Phone, Mail, Compass, ShieldCheck, Code2, Users2 } from "lucide-react";
+import Image from "next/image";
 import PageWrapper from "@/components/ui/PageWrapper";
 import PageHero from "@/components/ui/PageHero";
 import GlassCard from "@/components/ui/GlassCard";
