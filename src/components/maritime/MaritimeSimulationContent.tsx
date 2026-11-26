@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import Link from "next/link";
 import { motion } from "framer-motion";
 import {
   ArrowRight,
@@ -9,8 +8,6 @@ import {
   Download,
   FileText,
   Monitor,
-  Cpu,
-  Sliders,
   BookOpen,
   ClipboardCheck,
   Layers,
@@ -27,6 +24,7 @@ import {
   INSTRUCTOR_CAPABILITIES,
   BROCHURES,
   WHY_CHOOSE_ITEMS,
+  MARITIME_DISCLAIMER,
 } from "@/data/maritimeSimulation";
 import {
   HeroSimulatorConsole,
@@ -34,7 +32,7 @@ import {
   InstructorStationVisual,
 } from "./SimulatorVisuals";
 
-const WHY_ICONS = [Cpu, Monitor, Sliders, BookOpen, ClipboardCheck, Layers];
+const WHY_ICONS = [Monitor, BookOpen, ClipboardCheck, Layers];
 
 export default function MaritimeSimulationContent() {
   return (
@@ -66,12 +64,12 @@ export default function MaritimeSimulationContent() {
               </div>
 
               <h1 className="text-4xl sm:text-6xl lg:text-[4rem] font-extrabold tracking-tight leading-[0.98] text-white mb-6">
-                Three STCW Simulators.{" "}
-                <span className="text-[#9B111E]">One Standard PC.</span>
+                Three STCW simulators.{" "}
+                <span className="text-[#9B111E]">One standard PC.</span>
               </h1>
 
               <p className="text-lg sm:text-xl text-zinc-400 leading-relaxed max-w-xl mb-9">
-                GMDSS, Engine Room and Advanced IGF (dual-fuel) simulators for maritime training institutes. Each simulator runs on standard PCs, with an instructor station that controls the whole class.
+                GMDSS, Engine Room and Advanced IGF (dual-fuel) simulators for maritime training institutes. Each one runs in a browser on the PCs you already have, with an instructor station that controls the whole class.
               </p>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
@@ -79,7 +77,7 @@ export default function MaritimeSimulationContent() {
                   href="#book-demonstration"
                   className="inline-flex items-center justify-center gap-2.5 rounded-lg bg-[#9B111E] px-7 py-3.5 font-medium text-white transition-all duration-300 hover:bg-[#b81423] hover:shadow-[0_0_30px_rgba(155,17,30,0.4)] active:scale-[0.98]"
                 >
-                  <span>Book a Live Demonstration</span>
+                  <span>Book a live demonstration</span>
                   <ArrowRight size={17} />
                 </a>
 
@@ -87,7 +85,7 @@ export default function MaritimeSimulationContent() {
                   href="#simulators"
                   className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/[0.02] px-7 py-3.5 font-medium text-zinc-200 transition-all duration-300 hover:border-white hover:text-white active:scale-[0.98]"
                 >
-                  <span>Explore Simulators</span>
+                  <span>See the simulators</span>
                 </a>
               </div>
             </motion.div>
@@ -113,8 +111,7 @@ export default function MaritimeSimulationContent() {
                 {stat.value}
               </div>
               <div className="mt-4 pt-4 border-t border-white/10">
-                <div className="text-base font-bold text-white">{stat.label}</div>
-                <p className="mt-1 text-sm text-zinc-400">{stat.detail}</p>
+                <div className="text-base font-medium text-zinc-300">{stat.label}</div>
               </div>
             </GlassCard>
           ))}
@@ -129,7 +126,7 @@ export default function MaritimeSimulationContent() {
         <div className="max-w-3xl mb-14">
           <SectionLabel className="mb-4">THE SIMULATORS</SectionLabel>
           <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
-            Built Around the Course, Not Just the Equipment.
+            Built around the course, not just the equipment.
           </h2>
           <p className="mt-5 text-base sm:text-lg text-zinc-400 leading-relaxed">
             Every exercise follows the IMO model course for that subject, so trainees learn the procedure, and the instructor can show an auditor what was done.
@@ -185,7 +182,7 @@ export default function MaritimeSimulationContent() {
                     href={`#${sim.anchorId}`}
                     className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/[0.03] px-4 py-2.5 font-mono text-xs uppercase tracking-wider text-white transition-all hover:border-[#9B111E] hover:bg-[#9B111E]"
                   >
-                    <span>Explore Simulator</span>
+                    <span>See {sim.shortName}</span>
                     <ArrowRight size={14} />
                   </a>
                 </div>
@@ -232,29 +229,24 @@ export default function MaritimeSimulationContent() {
                     {sim.description}
                   </p>
 
-                  <div className="mt-5 flex flex-wrap gap-2.5">
-                    <span className="rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 font-mono text-xs text-zinc-300">
-                      {sim.courseMapping}
-                    </span>
-                    <span className="rounded-full border border-white/10 bg-white/[0.03] px-3.5 py-1 font-mono text-xs text-zinc-300">
-                      {sim.stations}
-                    </span>
-                  </div>
-
-                  <ul className="mt-7 grid gap-2.5 sm:grid-cols-2">
+                  <ul className="mt-7 space-y-3">
                     {sim.features.map((feature) => (
                       <li
                         key={feature}
-                        className="flex items-start gap-2.5 text-sm text-zinc-300 leading-relaxed"
+                        className="flex items-start gap-2.5 text-sm sm:text-base text-zinc-300 leading-relaxed"
                       >
                         <CheckCircle2
-                          size={15}
+                          size={16}
                           className="text-[#9B111E] shrink-0 mt-1"
                         />
                         <span>{feature}</span>
                       </li>
                     ))}
                   </ul>
+
+                  <p className="mt-6 pt-5 border-t border-white/10 font-mono text-xs text-zinc-400 leading-relaxed">
+                    {sim.courseMapping}
+                  </p>
                 </div>
 
                 <div
@@ -278,25 +270,24 @@ export default function MaritimeSimulationContent() {
       <section className="relative mx-auto max-w-7xl px-6 py-20 border-t border-white/10">
         <div className="grid gap-12 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-5">
-            <SectionLabel className="mb-4">INSTRUCTOR STATION</SectionLabel>
+            <SectionLabel className="mb-4">THE INSTRUCTOR STATION</SectionLabel>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
-              One Instructor. The Whole Class. Full Control.
+              One instructor. The whole class. Full control.
             </h2>
-            <p className="mt-5 text-base text-zinc-400 leading-relaxed">
-              Manage every trainee workstation from a single instructor console designed for live supervision, fault injection, and audit-ready assessment.
-            </p>
 
-            <ul className="mt-7 space-y-3">
+            <div className="mt-8 space-y-5">
               {INSTRUCTOR_CAPABILITIES.map((cap) => (
-                <li
-                  key={cap}
-                  className="flex items-start gap-3 text-sm sm:text-base text-zinc-200"
+                <div
+                  key={cap.title}
+                  className="rounded-xl border border-white/5 bg-white/[0.02] p-4"
                 >
-                  <span className="mt-2 h-1.5 w-1.5 rounded-full bg-[#9B111E] shrink-0" />
-                  <span>{cap}</span>
-                </li>
+                  <h3 className="text-base font-bold text-white">{cap.title}</h3>
+                  <p className="mt-1.5 text-sm text-zinc-400 leading-relaxed">
+                    {cap.description}
+                  </p>
+                </div>
               ))}
-            </ul>
+            </div>
           </div>
 
           <div className="lg:col-span-7">
@@ -308,9 +299,9 @@ export default function MaritimeSimulationContent() {
       {/* ── 6. COMPARISON TABLE ── */}
       <section className="relative mx-auto max-w-7xl px-6 py-20 border-t border-white/10">
         <div className="max-w-2xl mb-10">
-          <SectionLabel className="mb-4">COURSE MATRIX</SectionLabel>
+          <SectionLabel className="mb-4">AT A GLANCE</SectionLabel>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Which Simulator for Which Course?
+            Which simulator for which course
           </h2>
         </div>
 
@@ -320,7 +311,7 @@ export default function MaritimeSimulationContent() {
             <thead>
               <tr className="border-b border-white/10 bg-white/[0.02] font-mono text-xs uppercase tracking-wider text-zinc-400">
                 <th className="py-4 px-6">Simulator</th>
-                <th className="py-4 px-6">IMO Model Course</th>
+                <th className="py-4 px-6">IMO model course</th>
                 <th className="py-4 px-6">STCW</th>
                 <th className="py-4 px-6">Stations</th>
                 <th className="py-4 px-6">Highlights</th>
@@ -363,7 +354,7 @@ export default function MaritimeSimulationContent() {
               </div>
               <div className="grid grid-cols-2 gap-3 text-xs">
                 <div>
-                  <span className="block font-mono text-zinc-500 uppercase">IMO Course</span>
+                  <span className="block font-mono text-zinc-500 uppercase">IMO model course</span>
                   <span className="font-mono text-zinc-200">{row.imoCourse}</span>
                 </div>
                 <div>
@@ -379,7 +370,7 @@ export default function MaritimeSimulationContent() {
         </div>
       </section>
 
-      {/* ── 7. NEW SECTION: DOWNLOAD BROCHURES ── */}
+      {/* ── 7. DOWNLOAD BROCHURES SECTION (PRESERVED AS-IS) ── */}
       <section
         id="brochures"
         className="relative mx-auto max-w-7xl px-6 py-20 border-t border-white/10 scroll-mt-24"
@@ -443,16 +434,9 @@ export default function MaritimeSimulationContent() {
         </div>
       </section>
 
-      {/* ── 8. WHY CHOOSE ELIXIR WEBS? ── */}
+      {/* ── 8. FOUR BENEFITS SECTION ── */}
       <section className="relative mx-auto max-w-7xl px-6 py-20 border-t border-white/10">
-        <div className="max-w-2xl mb-12">
-          <SectionLabel className="mb-4">WHY ELIXIR WEBS</SectionLabel>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Why Choose Elixir Webs?
-          </h2>
-        </div>
-
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {WHY_CHOOSE_ITEMS.map((item, idx) => {
             const Icon = WHY_ICONS[idx % WHY_ICONS.length];
             return (
@@ -486,19 +470,12 @@ export default function MaritimeSimulationContent() {
 
         <div className="relative z-10 mx-auto max-w-4xl">
           <GlassCard className="p-8 sm:p-12 text-center border-white/10">
-            <div className="mb-6 inline-flex items-center gap-2.5 rounded-full border border-white/[0.08] bg-white/[0.03] px-4 py-1.5">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse" />
-              <span className="font-mono text-[10px] tracking-[0.28em] text-zinc-400 uppercase">
-                20-MINUTE ONLINE FACULTY SESSION
-              </span>
-            </div>
-
             <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white mb-5">
-              Book a Live Demonstration.
+              Book a live demonstration
             </h2>
 
             <p className="mx-auto max-w-2xl text-base sm:text-lg text-zinc-400 leading-relaxed mb-9">
-              See all three simulators run and assessed live in a 20-minute online session for your principal and faculty.
+              See all three simulators run and assessed, live, in a 20-minute online session for your principal and faculty.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
@@ -506,19 +483,19 @@ export default function MaritimeSimulationContent() {
                 href="mailto:info@elixirwebs.com?subject=Live%20Demonstration%20Request%20-%20Maritime%20Simulators"
                 className="inline-flex w-full sm:w-auto items-center justify-center gap-2.5 rounded-lg bg-[#9B111E] px-8 py-4 font-medium text-white transition-all duration-300 hover:bg-[#b81423] hover:shadow-[0_0_30px_rgba(155,17,30,0.4)] active:scale-[0.98]"
               >
-                <span>Book a Live Demonstration</span>
+                <span>Email us for a demo</span>
                 <ArrowRight size={17} />
               </a>
 
-              <Link
-                href="/contact"
+              <a
+                href="tel:+919304384685"
                 className="inline-flex w-full sm:w-auto items-center justify-center gap-2 rounded-lg border border-white/15 bg-white/[0.02] px-8 py-4 font-medium text-zinc-200 transition-all duration-300 hover:border-white hover:text-white active:scale-[0.98]"
               >
-                <span>Contact Our Team</span>
-              </Link>
+                <span>Call +91 93043 84685</span>
+              </a>
             </div>
 
-            {/* Direct Maritime Contact Channels */}
+            {/* Direct Contact */}
             <div className="pt-8 border-t border-white/10 grid gap-3 sm:grid-cols-3 text-left">
               <a
                 href="tel:+919304384685"
@@ -529,7 +506,7 @@ export default function MaritimeSimulationContent() {
                 </div>
                 <div className="min-w-0">
                   <span className="block font-mono text-[10px] uppercase tracking-wider text-zinc-500">
-                    Phone
+                    Contact
                   </span>
                   <span className="block text-sm font-medium text-white truncate group-hover:text-[#9B111E] transition-colors">
                     +91 93043 84685
@@ -573,6 +550,10 @@ export default function MaritimeSimulationContent() {
                 </div>
               </a>
             </div>
+
+            <p className="mt-8 text-xs text-zinc-500 leading-relaxed max-w-2xl mx-auto">
+              {MARITIME_DISCLAIMER}
+            </p>
           </GlassCard>
         </div>
       </section>

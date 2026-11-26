@@ -3,7 +3,6 @@ import { brochureLinks, type BrochureKey } from "@/config/brochures";
 export interface SimulatorStat {
   value: string;
   label: string;
-  detail: string;
 }
 
 export interface SimulatorOverview {
@@ -29,10 +28,14 @@ export interface SimulatorDetail {
   heading: string;
   description: string;
   courseMapping: string;
-  stations: string;
   features: string[];
   telemetryMetrics: { label: string; value: string }[];
   consoleModules: string[];
+}
+
+export interface InstructorCapability {
+  title: string;
+  description: string;
 }
 
 export interface BrochureItem {
@@ -48,18 +51,15 @@ export interface BrochureItem {
 export const QUICK_STATS: SimulatorStat[] = [
   {
     value: "3",
-    label: "Simulators",
-    detail: "GMDSS, Engine Room & Advanced IGF",
+    label: "simulators",
   },
   {
     value: "1 + 20",
-    label: "Stations per Class",
-    detail: "Instructor-led networked classroom",
+    label: "stations per class",
   },
   {
     value: "0",
-    label: "Special Hardware",
-    detail: "Runs on standard PCs and laptops",
+    label: "special hardware",
   },
 ];
 
@@ -75,7 +75,7 @@ export const SIMULATOR_OVERVIEWS: SimulatorOverview[] = [
     courseMapping: "IMO Model Course 1.25 · STCW A-IV/2",
     imoCourse: "1.25 (GOC)",
     stcwCode: "A-IV/2",
-    stations: "1 Instructor + 12 Trainees",
+    stations: "1 instructor + 12 trainees",
     stationsCompact: "1 + 12",
     highlights: "23 consoles, live chart, radio conditions",
     badgeCode: "SIM_01 // GOC",
@@ -87,11 +87,11 @@ export const SIMULATOR_OVERVIEWS: SimulatorOverview[] = [
     shortName: "Engine Room",
     category: "ENGINE ROOM · ERS",
     description:
-      "A large container vessel's machinery space built around a 6S80ME-C9.2 electronically controlled two-stroke main engine.",
+      "A large container vessel's machinery space around a 6S80ME-C9.2 electronically controlled main engine.",
     courseMapping: "IMO Model Course 2.07 · STCW A-III/1 & A-III/2",
     imoCourse: "2.07",
     stcwCode: "A-III/1, A-III/2",
-    stations: "1 Instructor + 20 Trainees",
+    stations: "1 instructor + 20 trainees",
     stationsCompact: "1 + 20",
     highlights: "18 exercises, 80 faults, ME-C engine",
     badgeCode: "SIM_02 // ERS",
@@ -103,11 +103,11 @@ export const SIMULATOR_OVERVIEWS: SimulatorOverview[] = [
     shortName: "Advanced IGF",
     category: "DUAL-FUEL · IGF",
     description:
-      "LNG and LPG bunkering, fuel tank, fuel gas supply and dual-fuel engines, with emergency shutdown systems.",
+      "LNG and LPG bunkering, fuel tank, fuel gas supply and dual-fuel engines, with ESD.",
     courseMapping: "IMO Model Courses 7.13 & 7.14 · STCW A-V/3-2",
     imoCourse: "7.13, 7.14",
     stcwCode: "A-V/3-2",
-    stations: "1 Instructor + 20 Trainees",
+    stations: "1 instructor + 20 trainees",
     stationsCompact: "1 + 20",
     highlights: "LNG/LPG bunkering, ESD, 28 faults",
     badgeCode: "SIM_03 // IGF",
@@ -118,117 +118,115 @@ export const SIMULATOR_DETAILS: SimulatorDetail[] = [
   {
     id: "gmdss",
     anchorId: "gmdss-simulator",
-    eyebrow: "GMDSS · IMO MODEL COURSE 1.25",
-    heading: "GMDSS Practical Training Station.",
+    eyebrow: "GENERAL OPERATOR'S CERTIFICATE · IMO MODEL COURSE 1.25",
+    heading: "GMDSS practical training station.",
     description:
-      "Trainees practise distress alerting, maritime safety information, beacons and routine traffic on consoles modelled on real bridge equipment.",
+      "Trainees practise distress alerting, maritime safety information, beacons and routine traffic on consoles drawn and wired like the units on the bridge. The instructor sets radio noise, satellite visibility and equipment faults from one screen.",
     courseMapping: "IMO Model Course 1.25 · STCW A-IV/2",
-    stations: "1 Instructor + 12 Trainees",
     features: [
-      "23 simulated equipment consoles.",
-      "VHF, MF/HF DSC, Inmarsat-C and Iridium distress alerts and relays.",
-      "NAVTEX, SafetyNET and HF MSI reception.",
-      "406 MHz EPIRB, radar SART and AIS-SART.",
-      "Voice, DSC, e-mail and telex, LRIT, SSAS and radio logbook.",
-      "Instructor-controlled radio conditions and equipment faults.",
-      "Live action logs and trainee assessment.",
+      "VHF, MF/HF DSC, Inmarsat-C and Iridium distress alerts and relays",
+      "NAVTEX, SafetyNET and HF MSI reception",
+      "406 MHz EPIRB, radar SART and AIS-SART",
+      "Voice, DSC, e-mail and telex, LRIT, SSAS and the radio logbook",
     ],
     telemetryMetrics: [
-      { label: "Consoles", value: "23 Units" },
-      { label: "Class Size", value: "1 + 12" },
-      { label: "Compliance", value: "STCW A-IV/2" },
+      { label: "equipment consoles", value: "23" },
+      { label: "instructor and trainees", value: "1 + 12" },
+      { label: "STCW competences", value: "A-IV/2" },
     ],
     consoleModules: [
-      "VHF DSC Ch.70",
-      "MF/HF 2187.5 kHz",
-      "Inmarsat-C / Iridium",
+      "VHF, MF/HF DSC",
+      "Inmarsat-C & Iridium",
       "NAVTEX & SafetyNET",
-      "406 MHz EPIRB / SART",
-      "Radio Logbook & SSAS",
+      "406 MHz EPIRB & SART",
+      "LRIT, SSAS & Logbook",
+      "Radio Noise & Faults",
     ],
   },
   {
     id: "engine-room",
     anchorId: "engine-room-simulator",
-    eyebrow: "ENGINE ROOM · IMO MODEL COURSE 2.07",
-    heading: "A Complete Engine Room on a Standard PC.",
+    eyebrow: "ENGINE ROOM SIMULATOR · STCW TRAINING",
+    heading: "A complete engine room on a standard PC.",
     description:
-      "A live machinery-space simulation built around a 6S80ME-C9.2 electronically controlled two-stroke main engine.",
-    courseMapping: "IMO Model Course 2.07 · STCW A-III/1 & A-III/2",
-    stations: "1 Instructor + 20 Trainees",
+      "A live machinery space built around a 6S80ME-C9.2 electronically controlled two-stroke main engine, for operational and management level engineer training.",
+    courseMapping:
+      "Mapped to IMO Model Course 2.07, STCW A-III/1 & A-III/2 and DG Shipping TEAP Part B – ERS course.",
     features: [
-      "18 assessed exercises.",
-      "80 instructor-injectable or scheduled faults.",
-      "35+ system mimics, consoles and MOP screens.",
-      "ECR, bridge and local control.",
-      "Main switchboard and PMS with four diesel generators.",
-      "Blackout and recovery scenarios.",
-      "Fuel, lubrication, cooling, starting air and steam systems.",
-      "Bilge, OWS and steering gear.",
-      "Indicator cards and engine load diagram.",
-      "Mapped to IMO Model Course 2.07 and STCW A-III/1 & A-III/2.",
+      "ECR, bridge and local control; ME engine control system and HCU",
+      "Switchboard and PMS: four diesel generators, turbo generator, blackout recovery",
+      "Fuel, lube, cooling, starting air, steam, bilge, OWS and steering gear",
+      "Indicator cards and engine load diagram with the live running point",
     ],
     telemetryMetrics: [
-      { label: "Exercises", value: "18 Assessed" },
-      { label: "Fault Bank", value: "80 Faults" },
-      { label: "Mimic Screens", value: "35+ Live" },
+      { label: "assessed exercises", value: "18" },
+      { label: "faults to inject or schedule", value: "80" },
+      { label: "mimics, consoles and MOP screens", value: "35+" },
     ],
     consoleModules: [
       "6S80ME-C9.2 Main Engine",
-      "Main Switchboard & PMS",
-      "4x Diesel Generators",
-      "MOP & ECR Consoles",
-      "Blackout & Recovery",
+      "ECR, Bridge & Local Control",
+      "Switchboard & PMS",
+      "4x Diesel & Turbo Gen",
+      "Indicator Cards & Load",
       "Bilge, OWS & Steering",
     ],
   },
   {
     id: "advanced-igf",
     anchorId: "advanced-igf-simulator",
-    eyebrow: "ADVANCED IGF · IMO MODEL COURSES 7.13 & 7.14",
-    heading: "A Complete Dual-Fuel Ship on a Standard PC.",
+    eyebrow: "ADVANCED IGF SIMULATOR · STCW TRAINING",
+    heading: "A complete dual-fuel ship on a standard PC.",
     description:
-      "An LNG- or LPG-fuelled ship's fuel system, from the bunker manifold to the engines, for advanced STCW training under the IGF Code.",
-    courseMapping: "IMO Model Courses 7.13 & 7.14 · STCW A-V/3-2 · IGF Code MSC.391(95)",
-    stations: "1 Instructor + 20 Trainees",
+      "An LNG- or LPG-fuelled ship's fuel system, from the bunker manifold to the engines, for STCW advanced training for ships subject to the IGF Code. Every set point is listed with its IGF Code or model course source.",
+    courseMapping:
+      "Mapped to IMO Model Courses 7.13 & 7.14, STCW Table A-V/3-2 and the IGF Code (MSC.391(95)).",
     features: [
-      "Three ship models covering LNG and LPG configurations.",
-      "28 instructor-injectable faults.",
-      "Four assessed exercises with replay.",
-      "Bunker station, hoses and ship-shore link.",
-      "Inerting, gassing-up and cool-down.",
-      "Fuel tank, PRVs, PBU and BOG.",
-      "Fuel gas supply and GVUs.",
-      "Dual-fuel engines and PMS.",
-      "ESD-1 / ESD-2.",
-      "Gas detection, ventilation and emergency systems.",
-      "Mapped to IMO Model Courses 7.13 & 7.14, STCW A-V/3-2 and IGF Code MSC.391(95).",
+      "Bunker station, hoses, ship–shore link and custody transfer",
+      "Inerting, gassing-up and cool-down; tank pressure, PBU, BOG and GCU",
+      "Fuel gas supply, GVUs and dual-fuel engines with PMS",
+      "ESD-1 / ESD-2, gas detection, ventilation, water curtain and DCP",
     ],
     telemetryMetrics: [
-      { label: "Ship Models", value: "3 LNG / LPG" },
-      { label: "Fault Bank", value: "28 Faults" },
-      { label: "ESD Logic", value: "ESD-1 / ESD-2" },
+      { label: "ship models, LNG and LPG", value: "3" },
+      { label: "faults the instructor can inject", value: "28" },
+      { label: "assessed exercises with replay", value: "4" },
     ],
     consoleModules: [
-      "Bunker Manifold & SSL",
+      "Bunker Station & SSL",
       "Inerting & Cool-Down",
-      "PRVs, PBU & BOG",
-      "FGSS & GVUs",
+      "PBU, BOG & GCU",
+      "Fuel Gas Supply & GVUs",
       "Dual-Fuel Engines & PMS",
-      "Gas Detection & ESD",
+      "ESD-1/2, Water Curtain & DCP",
     ],
   },
 ];
 
-export const INSTRUCTOR_CAPABILITIES: string[] = [
-  "Monitor every trainee station.",
-  "See live activities, alarms and actions.",
-  "Inject faults and set conditions.",
-  "Launch exercises and scenarios.",
-  "Send messages to individual trainees or the entire class.",
-  "Review action logs, replays and printable assessment reports.",
+export const INSTRUCTOR_CAPABILITIES: InstructorCapability[] = [
+  {
+    title: "See every station",
+    description:
+      "Who is logged in, the exercise each trainee is on, and live alarms and actions.",
+  },
+  {
+    title: "Inject faults and set conditions",
+    description:
+      "On one trainee or the whole class – a failed feeder, a blackout, a gas leak, radio static.",
+  },
+  {
+    title: "Launch and message",
+    description:
+      "Start exercises and scenarios, and message one trainee or everyone.",
+  },
+  {
+    title: "Debrief from the record",
+    description:
+      "Action logs, replays and printable reports show what each trainee actually did.",
+  },
 ];
 
+// Preserved as-is per separate brochure download requirement
 export const BROCHURES: BrochureItem[] = [
   {
     key: "gmdss",
@@ -264,33 +262,26 @@ export const BROCHURES: BrochureItem[] = [
 
 export const WHY_CHOOSE_ITEMS = [
   {
-    title: "No special hardware required.",
+    title: "No special hardware",
     description:
-      "Deploy across existing computer labs without proprietary panels, custom racks, or dedicated hardware maintenance.",
+      "Runs in a browser on standard PCs and laptops. One laptop is enough for a demo.",
   },
   {
-    title: "Runs on standard PCs and laptops.",
+    title: "Built on the model courses",
     description:
-      "Lightweight, responsive simulation architecture engineered to run smoothly on everyday classroom workstations.",
+      "Exercises follow the IMO model course lesson plans and STCW competences.",
   },
   {
-    title: "Instructor-controlled training environment.",
+    title: "Assessment for audits",
     description:
-      "Centralized classroom command lets faculty launch scenarios, inject faults, and monitor every station in real time.",
+      "Clear Competent / Not yet competent results, with printable reports.",
   },
   {
-    title: "IMO model course-aligned exercises.",
+    title: "Designed for teaching",
     description:
-      "Every scenario maps directly to IMO Model Courses 1.25, 2.07, 7.13, and 7.14 and STCW competency tables.",
-  },
-  {
-    title: "Assessment-ready results and reports.",
-    description:
-      "Automatic action logs, scenario replays, and printable evaluation reports ready for internal audits and inspections.",
-  },
-  {
-    title: "Original graphics and teaching-focused simulation environments.",
-    description:
-      "Clean, purpose-built mimic screens and bridge consoles designed for clarity during live instruction and assessment.",
+      "Original graphics, guided tasks and a briefing for every exercise.",
   },
 ];
+
+export const MARITIME_DISCLAIMER =
+  "For training and assessment only. The GMDSS simulator is not for navigation or for sending real distress alerts; simulated data is used for coast stations and satellite services.";
