@@ -172,11 +172,11 @@ export function SimulatorSchematic({
  * Instructor Station Control Console visual.
  */
 export function InstructorStationVisual() {
-  const stationLogs = [
-    { station: "STN-01", event: "Failed feeder — fault injected", status: "ACTIVE" },
-    { station: "STN-02", event: "Blackout recovery scenario", status: "LOGGED" },
-    { station: "STN-03", event: "Gas leak — ESD response recorded", status: "LOGGED" },
-    { station: "STN-04", event: "Radio static — conditions set", status: "ACTIVE" },
+  const instructorModules = [
+    { code: "01", label: "See every station — logged in, exercise, alarms and actions" },
+    { code: "02", label: "Inject faults — failed feeder, blackout, gas leak, radio static" },
+    { code: "03", label: "Launch and message — scenarios, one trainee or everyone" },
+    { code: "04", label: "Debrief from the record — action logs, replays, printable reports" },
   ];
 
   return (
@@ -218,34 +218,23 @@ export function InstructorStationVisual() {
         </div>
       </div>
 
-      {/* Live Action Log Feed */}
+      {/* Instructor Controls Overview */}
       <div className="rounded-xl border border-white/10 bg-black/50 p-4 space-y-2.5">
         <div className="flex items-center justify-between pb-2 border-b border-white/5">
           <span className="font-mono text-[10px] tracking-[0.2em] text-zinc-500 uppercase">
-            // ACTION LOGS &amp; CONDITIONS
+            // INSTRUCTOR CONTROLS
           </span>
           <span className="font-mono text-[10px] text-zinc-500">PRINTABLE REPORTS</span>
         </div>
-        {stationLogs.map((item) => (
+        {instructorModules.map((item) => (
           <div
-            key={item.station}
-            className="flex items-center justify-between gap-3 text-xs py-1.5 border-b border-white/[0.04] last:border-0"
+            key={item.code}
+            className="flex items-center gap-3 text-xs py-1.5 border-b border-white/[0.04] last:border-0"
           >
-            <div className="flex items-center gap-3 min-w-0">
-              <span className="font-mono text-[11px] text-[#9B111E] font-semibold shrink-0">
-                {item.station}
-              </span>
-              <span className="text-zinc-300 truncate">{item.event}</span>
-            </div>
-            <span
-              className={`font-mono text-[10px] px-2 py-0.5 rounded border shrink-0 ${
-                item.status === "LOGGED"
-                  ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-400"
-                  : "border-[#9B111E]/40 bg-[#9B111E]/15 text-zinc-200"
-              }`}
-            >
-              {item.status}
+            <span className="font-mono text-[11px] text-[#9B111E] font-semibold shrink-0">
+              {item.code}
             </span>
+            <span className="text-zinc-300">{item.label}</span>
           </div>
         ))}
       </div>
