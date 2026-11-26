@@ -193,6 +193,11 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link href="/maritime-simulation" className="transition-colors hover:text-white">
+                    Maritime Simulation
+                  </Link>
+                </li>
+                <li>
                   <Link href="/blog" className="transition-colors hover:text-white">
                     Insights & Blog
                   </Link>
